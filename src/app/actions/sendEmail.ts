@@ -1,58 +1,43 @@
-'use server'
+"use server";
 
-import nodemailer from 'nodemailer';
+import nodemailer from "nodemailer";
+import { formatPortfolioEmail } from "@/lib/portfolioEmail";
+import type { Locale } from "@/lib/locale";
 
-export async function sendEmail(_prevState: unknown, formData: FormData) {
-  const name = formData.get('name') as string;
-  const email = formData.get('email') as string;
-  const message = formData.get('message') as string;
+type SendResult = { success: true } | { success: false; reason: "invalid" | "unavailable" | "failed" };
 
-  // Basic validation
-  if (!name || !email || !message) {
-    return { success: false, message: 'Please fill in all fields.' };
-  }
+function readField(formData: FormData, key: string) {
+    const value = formData.get(key);
+    return typeof value === "string" ? value.trim() : "";
+}
 
-  // Check for environment variables
-  if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
-    console.error('Missing email credentials in environment variables.');
-    return { success: false, message: 'Server configuration error. Please contact me directly.' };
-  }
+export async function sendEmail(formData: FormData, locale: Locale): Promise<SendResult> {
+    const name = readField(formData, "name");
+    const email = readField(formData, "email");
+    const message = readField(formData, "message");
 
-  const transporter = nodemailer.createTransport({
-    service: 'gmail',
-    auth: {
-      user: process.env.EMAIL_USER,
-      pass: process.env.EMAIL_PASS,
-    },
-  });
+    if (!name || !message || !/^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/.test(email)) {
+        return { success: false, reason: "invalid" };
+    }
 
-  try {
-    await transporter.sendMail({
-      from: process.env.EMAIL_USER,
-      to: process.env.EMAIL_USER, // Send to yourself
-      replyTo: email, // Allow replying directly to the sender
-      subject: `New Portfolio Message from ${name}`,
-      text: `
-        Name: ${name}
-        Email: ${email}
-        Message: ${message}
-      `,
-      html: `
-        <div style="font-family: sans-serif; padding: 20px; color: #333;">
-          <h2 style="color: #0d9488;">New Message from Portfolio</h2>
-          <p><strong>Name:</strong> ${name}</p>
-          <p><strong>Email:</strong> ${email}</p>
-          <div style="background-color: #f3f4f6; padding: 15px; border-radius: 8px; margin-top: 10px;">
-            <p style="margin: 0;"><strong>Message:</strong></p>
-            <p style="margin-top: 5px; white-space: pre-wrap;">${message}</p>
-          </div>
-        </div>
-      `,
+    const user = process.env.EMAIL_USER;
+    const pass = process.env.EMAIL_PASS;
+    if (!user || !pass) {
+        console.error("Missing email credentials in environment variables.");
+        return { success: false, reason: "unavailable" };
+    }
+
+    const transporter = nodemailer.createTransport({
+        service: "gmail",
+        auth: { user, pass },
     });
 
-    return { success: true, message: 'Message sent successfully! I will get back to you soon.' };
-  } catch (error) {
-    console.error('Error sending email:', error);
-    return { success: false, message: 'Failed to send message. Please try again later.' };
-  }
+    try {
+        const letter = formatPortfolioEmail({ name, email, message, locale: locale === "ar" ? "ar" : "en" });
+        await transporter.sendMail({ from: user, to: user, ...letter });
+        return { success: true };
+    } catch (error) {
+        console.error("Error sending email:", error);
+        return { success: false, reason: "failed" };
+    }
 }

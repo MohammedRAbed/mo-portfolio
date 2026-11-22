@@ -54,6 +54,7 @@ export const skillIcons: Record<string, IconType> = {
     // Databases
     MySQL: SiMysql,
     Postgres: SiPostgresql,
+    PostgreSQL: SiPostgresql,
     Firebase: SiFirebase,
     SQLite: SiSqlite,
     MongoDB: SiMongodb,
@@ -65,5 +66,6 @@ export const skillIcons: Record<string, IconType> = {
     MVVM: FaCode, // Generic code icon
     "Clean Architecture": FaTools, // Generic tools icon
     Koin: FaCode, // No specific icon
+    "REST APIs": FaCode,
     Retrofit: FaServer, // No specific icon
 };

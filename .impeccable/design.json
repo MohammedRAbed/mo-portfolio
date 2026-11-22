@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-22T14:03:41.408258+00:00",
+  "title": "Mohammed Abed’s portfolio design system",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0081 86.1)",
+          "oklch(26% 0.0113 86.1)",
+          "oklch(38% 0.0149 86.1)",
+          "oklch(49% 0.0181 86.1)",
+          "oklch(61% 0.0152 86.1)",
+          "oklch(72% 0.0119 86.1)",
+          "oklch(84% 0.0084 86.1)",
+          "oklch(95% 0.0052 86.1)"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "tonalRamp": [
+          "oklch(15% 0.0118 87.9)",
+          "oklch(26% 0.0165 87.9)",
+          "oklch(38% 0.0216 87.9)",
+          "oklch(49% 0.0263 87.9)",
+          "oklch(61% 0.0221 87.9)",
+          "oklch(72% 0.0173 87.9)",
+          "oklch(84% 0.0122 87.9)",
+          "oklch(95% 0.0075 87.9)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0060 81.7)",
+          "oklch(26% 0.0084 81.7)",
+          "oklch(38% 0.0110 81.7)",
+          "oklch(49% 0.0134 81.7)",
+          "oklch(61% 0.0112 81.7)",
+          "oklch(72% 0.0088 81.7)",
+          "oklch(84% 0.0062 81.7)",
+          "oklch(95% 0.0038 81.7)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0091 81.3)",
+          "oklch(26% 0.0127 81.3)",
+          "oklch(38% 0.0167 81.3)",
+          "oklch(49% 0.0204 81.3)",
+          "oklch(61% 0.0170 81.3)",
+          "oklch(72% 0.0134 81.3)",
+          "oklch(84% 0.0094 81.3)",
+          "oklch(95% 0.0058 81.3)"
+        ]
+      },
+      "claret": {
+        "role": "primary",
+        "displayName": "Claret",
+        "tonalRamp": [
+          "oklch(15% 0.0472 11.8)",
+          "oklch(26% 0.0661 11.8)",
+          "oklch(38% 0.0868 11.8)",
+          "oklch(49% 0.1057 11.8)",
+          "oklch(61% 0.0885 11.8)",
+          "oklch(72% 0.0696 11.8)",
+          "oklch(84% 0.0490 11.8)",
+          "oklch(95% 0.0301 11.8)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0112 83.4)",
+          "oklch(26% 0.0157 83.4)",
+          "oklch(38% 0.0207 83.4)",
+          "oklch(49% 0.0252 83.4)",
+          "oklch(61% 0.0211 83.4)",
+          "oklch(72% 0.0166 83.4)",
+          "oklch(84% 0.0117 83.4)",
+          "oklch(95% 0.0072 83.4)"
+        ]
+      },
+      "strong-line": {
+        "role": "neutral",
+        "displayName": "Strong Line",
+        "tonalRamp": [
+          "oklch(15% 0.0109 80.6)",
+          "oklch(26% 0.0153 80.6)",
+          "oklch(38% 0.0201 80.6)",
+          "oklch(49% 0.0245 80.6)",
+          "oklch(61% 0.0205 80.6)",
+          "oklch(72% 0.0161 80.6)",
+          "oklch(84% 0.0113 80.6)",
+          "oklch(95% 0.0070 80.6)"
+        ]
+      },
+      "olive": {
+        "role": "tertiary",
+        "displayName": "Olive",
+        "tonalRamp": [
+          "oklch(15% 0.0278 128.7)",
+          "oklch(26% 0.0389 128.7)",
+          "oklch(38% 0.0511 128.7)",
+          "oklch(49% 0.0622 128.7)",
+          "oklch(61% 0.0521 128.7)",
+          "oklch(72% 0.0409 128.7)",
+          "oklch(84% 0.0288 128.7)",
+          "oklch(95% 0.0177 128.7)"
+        ]
+      },
+      "band": {
+        "role": "secondary",
+        "displayName": "Band",
+        "tonalRamp": [
+          "oklch(15% 0.0155 2.1)",
+          "oklch(26% 0.0217 2.1)",
+          "oklch(38% 0.0285 2.1)",
+          "oklch(49% 0.0347 2.1)",
+          "oklch(61% 0.0290 2.1)",
+          "oklch(72% 0.0228 2.1)",
+          "oklch(84% 0.0161 2.1)",
+          "oklch(95% 0.0099 2.1)"
+        ]
+      },
+      "on-band": {
+        "role": "secondary",
+        "displayName": "On Band",
+        "tonalRamp": [
+          "oklch(15% 0.0143 85.5)",
+          "oklch(26% 0.0200 85.5)",
+          "oklch(38% 0.0262 85.5)",
+          "oklch(49% 0.0320 85.5)",
+          "oklch(61% 0.0268 85.5)",
+          "oklch(72% 0.0210 85.5)",
+          "oklch(84% 0.0148 85.5)",
+          "oklch(95% 0.0091 85.5)"
+        ]
+      },
+      "dark-paper": {
+        "role": "neutral",
+        "displayName": "Dark Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0031 67.5)",
+          "oklch(26% 0.0044 67.5)",
+          "oklch(38% 0.0057 67.5)",
+          "oklch(49% 0.0070 67.5)",
+          "oklch(61% 0.0059 67.5)",
+          "oklch(72% 0.0046 67.5)",
+          "oklch(84% 0.0032 67.5)",
+          "oklch(95% 0.0020 67.5)"
+        ]
+      },
+      "dark-sheet": {
+        "role": "neutral",
+        "displayName": "Dark Sheet",
+        "tonalRamp": [
+          "oklch(15% 0.0040 67.5)",
+          "oklch(26% 0.0057 67.5)",
+          "oklch(38% 0.0074 67.5)",
+          "oklch(49% 0.0090 67.5)",
+          "oklch(61% 0.0076 67.5)",
+          "oklch(72% 0.0060 67.5)",
+          "oklch(84% 0.0042 67.5)",
+          "oklch(95% 0.0026 67.5)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0121 83.5)",
+          "oklch(26% 0.0169 83.5)",
+          "oklch(38% 0.0222 83.5)",
+          "oklch(49% 0.0270 83.5)",
+          "oklch(61% 0.0226 83.5)",
+          "oklch(72% 0.0178 83.5)",
+          "oklch(84% 0.0125 83.5)",
+          "oklch(95% 0.0077 83.5)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0125 78.1)",
+          "oklch(26% 0.0175 78.1)",
+          "oklch(38% 0.0230 78.1)",
+          "oklch(49% 0.0280 78.1)",
+          "oklch(61% 0.0234 78.1)",
+          "oklch(72% 0.0184 78.1)",
+          "oklch(84% 0.0130 78.1)",
+          "oklch(95% 0.0080 78.1)"
+        ]
+      },
+      "dark-claret": {
+        "role": "primary",
+        "displayName": "Dark Claret",
+        "tonalRamp": [
+          "oklch(15% 0.0388 17.5)",
+          "oklch(26% 0.0543 17.5)",
+          "oklch(38% 0.0712 17.5)",
+          "oklch(49% 0.0867 17.5)",
+          "oklch(61% 0.0726 17.5)",
+          "oklch(72% 0.0571 17.5)",
+          "oklch(84% 0.0402 17.5)",
+          "oklch(95% 0.0247 17.5)"
+        ]
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0.0079 70.6)",
+          "oklch(26% 0.0111 70.6)",
+          "oklch(38% 0.0145 70.6)",
+          "oklch(49% 0.0177 70.6)",
+          "oklch(61% 0.0148 70.6)",
+          "oklch(72% 0.0117 70.6)",
+          "oklch(84% 0.0082 70.6)",
+          "oklch(95% 0.0050 70.6)"
+        ]
+      },
+      "dark-strong-line": {
+        "role": "neutral",
+        "displayName": "Dark Strong Line",
+        "tonalRamp": [
+          "oklch(15% 0.0113 65.2)",
+          "oklch(26% 0.0158 65.2)",
+          "oklch(38% 0.0207 65.2)",
+          "oklch(49% 0.0252 65.2)",
+          "oklch(61% 0.0211 65.2)",
+          "oklch(72% 0.0166 65.2)",
+          "oklch(84% 0.0117 65.2)",
+          "oklch(95% 0.0072 65.2)"
+        ]
+      },
+      "dark-olive": {
+        "role": "tertiary",
+        "displayName": "Dark Olive",
+        "tonalRamp": [
+          "oklch(15% 0.0327 127.3)",
+          "oklch(26% 0.0458 127.3)",
+          "oklch(38% 0.0601 127.3)",
+          "oklch(49% 0.0731 127.3)",
+          "oklch(61% 0.0613 127.3)",
+          "oklch(72% 0.0482 127.3)",
+          "oklch(84% 0.0339 127.3)",
+          "oklch(95% 0.0208 127.3)"
+        ]
+      },
+      "dark-band": {
+        "role": "secondary",
+        "displayName": "Dark Band",
+        "tonalRamp": [
+          "oklch(15% 0.0152 355.0)",
+          "oklch(26% 0.0212 355.0)",
+          "oklch(38% 0.0279 355.0)",
+          "oklch(49% 0.0339 355.0)",
+          "oklch(61% 0.0284 355.0)",
+          "oklch(72% 0.0224 355.0)",
+          "oklch(84% 0.0157 355.0)",
+          "oklch(95% 0.0097 355.0)"
+        ]
+      },
+      "mark-ink": {
+        "role": "neutral",
+        "displayName": "Developer marks"
+      },
+      "dark-mark-ink": {
+        "role": "neutral",
+        "displayName": "Developer marks on dark stock"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Portfolio name."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project and role titles."
+      },
+      "emphasis": {
+        "displayName": "Emphasis",
+        "purpose": "Italic words in English headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, form fields, links, and buttons."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Categories and availability."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "PHP syntax, stack names, English dates, and screenshot counts."
+      },
+      "display-stacked": {
+        "displayName": "Stacked display",
+        "purpose": "Hero name at widths of 800px and below."
+      },
+      "arabic-display": {
+        "displayName": "Arabic display",
+        "purpose": "Portfolio name and Arabic headings."
+      },
+      "arabic-body": {
+        "displayName": "Arabic reading face",
+        "purpose": "Arabic prose, labels, forms, and controls."
+      }
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2,.75,.22,1)",
+        "purpose": "Portrait and headline entrances, project covers, and disclosure height."
+      },
+      {
+        "name": "details",
+        "value": "340ms",
+        "purpose": "Expansion and collapse when intrinsic size interpolation is available."
+      },
+      {
+        "name": "gallery-enter",
+        "value": "340ms",
+        "purpose": "Bring the screenshot viewer into focus."
+      },
+      {
+        "name": "gallery-exit",
+        "value": "200ms",
+        "purpose": "Return to the same project card after dismissal."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "950px"
+      },
+      {
+        "name": "compact-masthead",
+        "value": "880px"
+      },
+      {
+        "name": "stacked",
+        "value": "800px"
+      },
+      {
+        "name": "phone",
+        "value": "480px"
+      },
+      {
+        "name": "narrow-phone",
+        "value": "365px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Leads readers to the featured work.",
+      "html": "<button class=\"ds-primary\">View Projects</button>",
+      "css": ".ds-primary {font:0.9rem/1.65 var(--body,sans-serif);padding:11px 20px;min-height:45px;border-radius:0;cursor:pointer;transition:transform .2s,background .2s,color .2s;color:var(--paper,#f6f0e3);background:var(--claret,#7d303e);border:1px solid transparent} .ds-primary:hover {transform:translateY(-2px);background:color-mix(in srgb,var(--claret,#7d303e) 85%,var(--ink,#302c25))} .ds-primary:focus-visible {outline:2px solid var(--claret,#7d303e);outline-offset:4px}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Offers a second action beside the primary control.",
+      "html": "<button class=\"ds-secondary\">Download CV</button>",
+      "css": ".ds-secondary {font:0.9rem/1.65 var(--body,sans-serif);padding:11px 20px;min-height:45px;border-radius:0;cursor:pointer;transition:transform .2s,background .2s,color .2s;color:var(--ink,#302c25);background:transparent;border:1px solid var(--strong-line,#82796a)} .ds-secondary:hover {transform:translateY(-2px);border-color:var(--claret,#7d303e);color:var(--claret,#7d303e)} .ds-secondary:focus-visible {outline:2px solid var(--claret,#7d303e);outline-offset:4px}"
+    },
+    {
+      "name": "Contact field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A labeled field on the contact band.",
+      "html": "<label class=\"ds-form\">Name<input class=\"ds-field\" placeholder=\"John Doe\"></label>",
+      "css": ".ds-form {display:block;padding:16px;background:var(--band,#432c32);color:var(--on-band,#fbf0d9);font:16px/1.65 var(--body,sans-serif)} .ds-field {display:block;margin-top:4px;padding:10px 12px;background:#fff6e90a;color:inherit;border:1px solid #9f8587;border-radius:0;font:inherit} .ds-field::placeholder {color:#c6b5b1} .ds-field:focus-visible {outline:2px solid #f0b9b3;outline-offset:4px}"
+    },
+    {
+      "name": "Navigation link",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "An anchor in the horizontal masthead.",
+      "html": "<a class=\"ds-nav\" href=\"#projects\">Projects</a>",
+      "css": ".ds-nav {display:inline-block;padding:10px 0;color:var(--ink,#302c25);font:.9rem/1.65 var(--body,sans-serif);text-decoration:none} .ds-nav:hover,.ds-nav:focus-visible {text-decoration:underline;text-decoration-color:var(--claret,#7d303e);text-underline-offset:.45em} .ds-nav:focus-visible {outline:2px solid var(--claret,#7d303e);outline-offset:4px}"
+    },
+    {
+      "name": "Project disclosure",
+      "kind": "custom",
+      "refersTo": "disclosure-icon",
+      "description": "Expands a project’s implementation notes in place.",
+      "html": "<details class=\"ds-details\"><summary>Project details<span aria-hidden=\"true\"></span></summary><p>Built an administration workflow for catalog updates, manual payment verification, and order processing.</p></details>",
+      "css": ".ds-details {color:var(--ink,#302c25);border-block:1px solid var(--line,#c4bbaa);font:.86rem/1.65 var(--body,sans-serif)} .ds-details summary {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;cursor:pointer} .ds-details summary:hover {color:var(--claret,#7d303e)} .ds-details span {display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--line,#c4bbaa);border-radius:50%} .ds-details span::before {content:\"+\"} .ds-details[open] span {background:var(--claret,#7d303e);color:var(--paper,#f6f0e3)} .ds-details[open] span::before {content:\"−\"} .ds-details summary:focus-visible {outline:2px solid var(--claret,#7d303e);outline-offset:4px}"
+    },
+    {
+      "name": "Screenshot gallery control",
+      "kind": "button",
+      "refersTo": "gallery-trigger",
+      "description": "Opens a project’s screenshot viewer.",
+      "html": "<button class=\"ds-gallery\">View screenshots <span>8</span></button>",
+      "css": ".ds-gallery {display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:7px 11px;border:1px solid var(--line,#c4bbaa);background:color-mix(in srgb,var(--claret,#7d303e) 7%,var(--paper,#f6f0e3));color:var(--claret,#7d303e);font:.88rem/1.65 var(--body,sans-serif);cursor:pointer} .ds-gallery span {font-family:monospace;padding-inline-start:9px;border-inline-start:1px solid var(--line,#c4bbaa)} .ds-gallery:hover {border-color:var(--claret,#7d303e)} .ds-gallery:focus-visible {outline:2px solid var(--claret,#7d303e);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The vintage software manual",
+    "overview": "An engraved portrait, a serif masthead, and visible paper grain give the page the character of a printed software manual. Real project screenshots open in a focused viewer.",
+    "keyCharacteristics": [
+      "Warm paper and claret ink in the light theme, with a charcoal reading surface in the dark theme.",
+      "Separate typefaces for titles, editorial emphasis, prose, labels, and code.",
+      "Ruled project and experience entries, with Arabic typography and right-to-left layouts."
+    ]
+  }
+}
