@@ -6,6 +6,7 @@ type Experience = {
     company: Localized;
     type: "contract" | "volunteer" | "internship";
     periods: { start: string; end: string }[];
+    skills: string[];
     details: Localized[];
 };
 
@@ -16,6 +17,7 @@ export const experience: Experience[] = [
         company: { en: "Samir Mansour Bookshop", ar: "مكتبة سمير منصور" },
         type: "contract",
         periods: [{ start: "2026-01", end: "2026-09" }],
+        skills: ["Laravel", "PHP", "PostgreSQL", "Next.js", "REST APIs", "Laravel Sanctum"],
         details: [
             {
                 en: "Engineered Laravel and PostgreSQL APIs to connect the Arabic bookstore’s catalog, checkout, and order management to a Next.js storefront.",
@@ -37,6 +39,7 @@ export const experience: Experience[] = [
         company: { en: "Elyaa Marketplace", ar: "سوق إيلياء الإلكتروني" },
         type: "contract",
         periods: [{ start: "2023-06", end: "2023-10" }, { start: "2025-09", end: "2025-11" }],
+        skills: ["WordPress", "WooCommerce", "Dokan", "PHP", "MySQL"],
         details: [
             {
                 en: "Developed a multilingual, multi-vendor marketplace for Jerusalem’s Old City, giving independent merchants a shared platform to showcase their products.",
@@ -54,6 +57,7 @@ export const experience: Experience[] = [
         company: { en: "Palestinian Detainees’ Families Association (Remote)", ar: "جمعية أهالي الأسرى الفلسطينيين (عن بُعد)" },
         type: "volunteer",
         periods: [{ start: "2023-01", end: "2023-06" }],
+        skills: ["MySQL", "SQL"],
         details: [
             {
                 en: "Contributed to a web-based records archive that centralizes detainee information for structured documentation and retrieval.",
@@ -71,6 +75,7 @@ export const experience: Experience[] = [
         company: { en: "NewLine Tech (Gaza, on-site)", ar: "NewLine Tech (غزة، حضوريًا)" },
         type: "internship",
         periods: [{ start: "2021-10", end: "2021-12" }],
+        skills: ["Android", "Kotlin", "Android XML", "Retrofit", "REST APIs"],
         details: [
             {
                 en: "Developed splash, onboarding, and authentication screens with Kotlin and XML, focusing on consistent interfaces and navigation flows.",

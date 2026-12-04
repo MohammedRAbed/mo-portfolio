@@ -1,19 +1,18 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowLeft, ArrowRight, Images, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Maximize, X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import type { GalleryLabels } from "@/data/portfolioCopy";
 import { formatNumber, type Locale } from "@/lib/locale";
 
 type Slide = { src: string; caption: string };
 
-export default function ProjectGallery({ title, slides, labels, locale, triggerId }: {
+export default function ProjectGallery({ title, slides, labels, locale }: {
     title: string;
     slides: Slide[];
     labels: GalleryLabels;
     locale: Locale;
-    triggerId?: string;
 }) {
     const dialogRef = useRef<HTMLDialogElement>(null);
     const thumbnailStrip = useRef<HTMLDivElement>(null);
@@ -22,8 +21,8 @@ export default function ProjectGallery({ title, slides, labels, locale, triggerI
     const [index, setIndex] = useState(0);
     const slide = slides[index];
 
-    function open() {
-        setIndex(0);
+    function open(firstSlide: number) {
+        setIndex(firstSlide);
         setHasOpened(true);
         dialogRef.current?.showModal();
     }
@@ -45,11 +44,18 @@ export default function ProjectGallery({ title, slides, labels, locale, triggerI
 
     return (
         <>
-            <button type="button" id={triggerId} className="gallery-trigger" aria-haspopup="dialog" onClick={open}>
-                <Images size={17} aria-hidden="true" />
-                {labels.gallery}<span className="sr-only">: {title}</span>
-                <span className="gallery-total" aria-hidden="true">{formatNumber(slides.length, locale)}</span>
-            </button>
+            <div className="project-screenshots" role="group" aria-label={labels.gallerySuffix}>
+                {slides.map(({ src, caption }, slideIndex) => (
+                    <figure key={src}>
+                        <button type="button" className="screenshot-tile" aria-haspopup="dialog"
+                            aria-label={`${labels.enlarge}: ${caption}`} onClick={() => open(slideIndex)}>
+                            <Image src={src} alt="" fill sizes="(max-width: 599px) 83vw, (max-width: 1393px) 42vw, 580px" />
+                            <span className="screenshot-enlarge"><Maximize size={16} aria-hidden="true" /></span>
+                        </button>
+                        <figcaption>{caption}</figcaption>
+                    </figure>
+                ))}
+            </div>
             <dialog ref={dialogRef} className="gallery-dialog" aria-labelledby={titleId}
                 onClick={(event) => {
                     if (event.target === event.currentTarget) event.currentTarget.close();

@@ -1,0 +1,432 @@
+{
+  "source": "https://mostaql.com/u/MoRAbed/portfolio",
+  "capturedOn": "2026-12-04",
+  "assetRoot": "/home/moabed/Downloads/Mostaql Portfolio",
+  "notes": [
+    "The numbered asset folders define website order. Dates follow the labels on Mostaql. A null completion date means the listing does not show one.",
+    "English working titles and proposed filters are editorial metadata for the portfolio. Arabic titles and descriptions, dates, skills, and published media links are from Mostaql."
+  ],
+  "projects": [
+    {
+      "order": 1,
+      "mostaqlId": "3960628",
+      "url": "https://mostaql.com/portfolio/3960628-تطوير-منصة-تجارة-إلكترونية-لمكتبة-سمير-منصور",
+      "workingTitleEn": "Samir Mansour Bookshop",
+      "titleAr": "تطوير منصة تجارة إلكترونية لمكتبة سمير منصور",
+      "descriptionAr": "منصة تجارة إلكترونية مخصصة لمكتبة سمير منصور، تهدف إلى توفير تجربة متكاملة لشراء الكتب الورقية والإلكترونية، وتسهيل إدارة عمليات البيع والطلبات من خلال نظام مركزي.\n\nتوليت تطوير البنية الخلفية للمنصة وربطها بواجهات الموقع، مع الاهتمام بأمان البيانات واستقرار النظام وقابليته للتطوير مستقبلًا.\n\nأبرز خصائص المشروع:\n\n- تصفح الكتب والبحث عنها وتصنيفها حسب المؤلفين والأقسام.\n\n- إدارة سلة المشتريات والطلبات وعمليات التحقق من الدفع.\n\n- بيع الكتب الإلكترونية وإتاحة تحميلها بصورة آمنة بعد الشراء.\n\n- لوحة تحكم لإدارة الكتب والمخزون والطلبات والمستخدمين.\n\n- إدارة صلاحيات المستخدمين وحماية البيانات.\n\nالتقنيات المستخدمة:\n\nLaravel, PostgreSQL, Next.js, REST APIs, Laravel Sanctum.",
+      "technologies": [
+        "Laravel",
+        "PostgreSQL",
+        "Next.js",
+        "REST APIs",
+        "Laravel Sanctum"
+      ],
+      "publishedDate": "2026-12-01",
+      "completionDate": "2026-09-15",
+      "skills": [
+        "التجارة الإلكترونية",
+        "لارافيل",
+        "PHP",
+        "PostgreSQL",
+        "اختبار المواقع",
+        "React",
+        "واجهة برمجة التطبيقات",
+        "برمجة مواقع",
+        "Back End",
+        "تطوير الويب الكامل",
+        "Next.js"
+      ],
+      "proposedFilters": [
+        "Web",
+        "Backend & APIs"
+      ],
+      "cover": "01-samir/cover.jpg",
+      "detailImages": [
+        "01-samir/detail-01-catalog.jpg",
+        "01-samir/detail-02-book.jpg",
+        "01-samir/detail-03-community.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c0eaca09/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c0eeb823/detail-02-book.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c0f29487/detail-01-catalog.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c0f5a9bb/detail-03-community.jpg"
+      ]
+    },
+    {
+      "order": 2,
+      "mostaqlId": "2990819",
+      "url": "https://mostaql.com/portfolio/2990819-إيلياء-منصة-تجارة-إلكترونية-متعددة-البائعين",
+      "workingTitleEn": "Elyaa Store",
+      "titleAr": "إيلياء: منصة تجارة إلكترونية متعددة البائعين",
+      "descriptionAr": "منصة تجارة إلكترونية متعددة البائعين، تهدف إلى مساعدة تجار البلدة القديمة في القدس على توسيع نطاق أعمالهم والوصول إلى عملاء جدد من خلال جمع متاجرهم ومنتجاتهم في منصة إلكترونية موحدة.\n\nعملت على تطوير المنصة وتخصيص وظائفها بما يتناسب مع طبيعة الأسواق المحلية واحتياجات التجار، مع التركيز على سهولة الاستخدام وإدارة المتاجر والمنتجات.\n\nأبرز خصائص المشروع:\n\n- نظام تجارة إلكترونية متعدد البائعين (Multi-Vendor Marketplace).\n\n- واجهات متاجر مستقلة لكل تاجر ضمن المنصة.\n\n- إدارة المنتجات وتصنيفها حسب المتاجر والأسواق.\n\n- تخصيص وظائف المتاجر وفق احتياجات المشروع.\n\n- دعم تعدد اللغات.\n\nصُممت المنصة لتخدم التجار في نحو عشرة أسواق تقليدية في البلدة القديمة بالقدس، وتساعدهم على الانتقال إلى التجارة الإلكترونية.\n\nالتقنيات المستخدمة:\n\nWordPress, WooCommerce, PHP, MySQL.",
+      "technologies": [
+        "WordPress",
+        "WooCommerce",
+        "PHP",
+        "MySQL"
+      ],
+      "publishedDate": "2025-08-02",
+      "completionDate": "2025-12-01",
+      "skills": [
+        "CSS",
+        "التجارة الإلكترونية",
+        "HTML",
+        "MySQL",
+        "PHP",
+        "ووردبريس",
+        "ووكومرس"
+      ],
+      "proposedFilters": [
+        "Web"
+      ],
+      "cover": "02-elyaa/cover.jpg",
+      "detailImages": [
+        "02-elyaa/detail-01-products.jpg",
+        "02-elyaa/detail-02-shops.jpg",
+        "02-elyaa/detail-03-vendor-admin.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c2888385/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c28d1b18/detail-01-products.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2915153/detail-02-shops.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c294d56f/detail-03-vendor-admin.jpg"
+      ]
+    },
+    {
+      "order": 3,
+      "mostaqlId": "2990905",
+      "url": "https://mostaql.com/portfolio/2990905-لقطة-تطوير-تطبيق-أندرويد-لبيع-وشراء-السلع-المستعملة",
+      "workingTitleEn": "Luqta",
+      "titleAr": "لقطة: تطوير تطبيق أندرويد لبيع وشراء السلع المستعملة",
+      "descriptionAr": "تطبيق أندرويد للتجارة الإلكترونية يتيح للمستخدمين تصفح السلع المستعملة والاطلاع على تفاصيلها وإتمام الطلبات من الهاتف.\n\nطوّرت واجهات التطبيق باستخدام Jetpack Compose، وربطتها بواجهات برمجة التطبيقات، مع تنظيم منطق العرض والبيانات وفق معمارية MVVM.\n\nأبرز خصائص المشروع:\n\n- تصفح المنتجات حسب الفئة والاطلاع على تفاصيلها.\n\n- إضافة المنتجات إلى السلة وتحديد الكميات وإتمام الطلب.\n\n- عرض التقييمات وإضافة مراجعات للمنتجات.\n\n- إدخال قسائم الخصم من سلة المشتريات.\n\nالتقنيات المستخدمة:\n\nKotlin, Jetpack Compose, MVVM, Clean Architecture, Koin, Retrofit, OkHttp, REST APIs.",
+      "technologies": [
+        "Kotlin",
+        "Jetpack Compose",
+        "MVVM",
+        "Clean Architecture",
+        "Koin",
+        "Retrofit",
+        "OkHttp",
+        "REST APIs"
+      ],
+      "publishedDate": "2025-08-02",
+      "completionDate": null,
+      "skills": [
+        "برمجة أندرويد",
+        "التجارة الإلكترونية",
+        "واجهة برمجة التطبيقات",
+        "أندرويد ستوديو",
+        "كوتلن",
+        "تصميم تطبيقات",
+        "MVVM",
+        "تطوير التطبيقات"
+      ],
+      "proposedFilters": [
+        "Android"
+      ],
+      "cover": "03-luqta/cover.jpg",
+      "detailImages": [
+        "03-luqta/detail-01-browse.jpg",
+        "03-luqta/detail-02-listing-and-review.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c29ccc15/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2a14f21/detail-02-listing-and-review.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2a3efc0/detail-01-browse.jpg"
+      ]
+    },
+    {
+      "order": 4,
+      "mostaqlId": "2990793",
+      "url": "https://mostaql.com/portfolio/2990793-تطوير-نظام-لإدارة-المتطوعين-وتنسيق-المهام-باستخدام-laravel",
+      "workingTitleEn": "Volunteer Management System",
+      "titleAr": "تطوير نظام لإدارة المتطوعين وتنسيق المهام باستخدام Laravel",
+      "descriptionAr": "نظام ويب يساعد المؤسسات على تنظيم بيانات المتطوعين وتوزيع المهام ومتابعة التكليفات من لوحة تحكم مركزية.\n\nطوّرت النظام باستخدام Laravel وواجهة Sneat Admin، ونظّمت إدارة سجلات المتطوعين والمهام في واجهة واحدة.\n\nأبرز خصائص المشروع:\n\n- إضافة المتطوعين وتسجيل بيانات التواصل والمهارات والتوفر.\n\n- إنشاء المهام وإدخال أوصافها ومتطلباتها.\n\n- إسناد المهام إلى المتطوعين وعرض التكليفات في لوحة التحكم.\n\nالتقنيات المستخدمة:\n\nLaravel, PHP, Sneat Admin, Bootstrap 5, HTML, CSS, JavaScript.",
+      "technologies": [
+        "Laravel",
+        "PHP",
+        "Sneat Admin",
+        "Bootstrap 5",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "publishedDate": "2025-08-02",
+      "completionDate": null,
+      "skills": [
+        "CSS",
+        "HTML",
+        "جافا سكريبت",
+        "لارافيل",
+        "PHP",
+        "بوتستراب 5"
+      ],
+      "proposedFilters": [
+        "Web",
+        "Backend & APIs"
+      ],
+      "cover": "04-volunteers/cover.jpg",
+      "detailImages": [
+        "04-volunteers/detail-01-assignments.jpg",
+        "04-volunteers/detail-02-intake-and-tasks.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c2e8d5e2/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2ecbc69/detail-01-assignments.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2f09fe4/detail-02-intake-and-tasks.jpg"
+      ]
+    },
+    {
+      "order": 5,
+      "mostaqlId": "2990897",
+      "url": "https://mostaql.com/portfolio/2990897-تطوير-واجهة-rest-لإدارة-المصروفات-باستخدام-nodejs",
+      "workingTitleEn": "Expense Tracker API",
+      "titleAr": "تطوير واجهة REST لإدارة المصروفات باستخدام Node.js",
+      "descriptionAr": "واجهة برمجة تطبيقات لإدارة سجلات المصروفات اليومية، يمكن ربطها بتطبيقات الويب أو الهاتف.\n\nطوّرت الواجهة باستخدام Node.js وExpress، ونظّمت عمليات إدارة السجلات وفق نمط REST لتسهيل التكامل معها.\n\nأبرز خصائص المشروع:\n\n- إضافة سجلات المصروفات واسترجاعها.\n\n- تعديل بيانات السجلات وحذفها.\n\n- توفير واجهة موحدة لعمليات إنشاء السجلات وقراءتها وتحديثها وحذفها.\n\nالتقنيات المستخدمة:\n\nNode.js, Express.js, JavaScript, REST API, MongoDB, Mongoose, JWT.",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "JavaScript",
+        "REST API",
+        "MongoDB",
+        "Mongoose",
+        "JWT"
+      ],
+      "publishedDate": "2025-08-02",
+      "completionDate": null,
+      "skills": [
+        "Express JS",
+        "جافا سكريبت",
+        "node.js",
+        "واجهة برمجة التطبيقات",
+        "مونجو دي بي",
+        "Back End",
+        "Mongoose"
+      ],
+      "proposedFilters": [
+        "Backend & APIs"
+      ],
+      "cover": "05-expenses/cover.jpg",
+      "detailImages": [
+        "05-expenses/detail-01-create-and-read.jpg",
+        "05-expenses/detail-02-update-and-delete.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c2953538/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2e97559/detail-01-create-and-read.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2ec989f/detail-02-update-and-delete.jpg"
+      ]
+    },
+    {
+      "order": 6,
+      "mostaqlId": "3202342",
+      "url": "https://mostaql.com/portfolio/3202342-كورنرز-تطوير-تطبيق-أندرويد-لتوصيل-الوجبات",
+      "workingTitleEn": "Corners",
+      "titleAr": "كورنرز: تطوير تطبيق أندرويد لتوصيل الوجبات",
+      "descriptionAr": "تطبيق أندرويد لتصفح المطاعم وقوائم الوجبات وإدارة الطلبات، بواجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار.\n\nطوّرت التطبيق باستخدام Kotlin وواجهات XML، وربطته بواجهات برمجة التطبيقات باستخدام Retrofit، واستخدمت Glide لتحميل صور المطاعم والوجبات.\n\nأبرز خصائص المشروع:\n\n- تصفح المطاعم وعرض قوائم الوجبات وتفاصيلها.\n\n- إضافة الوجبات إلى سلة المشتريات وإدارة الطلب.\n\n- تتبع حالة الطلب والاطلاع على سجل الطلبات.\n\nالتقنيات المستخدمة:\n\nKotlin, Android XML, Retrofit, Glide, Firebase Authentication, Google Maps.",
+      "technologies": [
+        "Kotlin",
+        "Android XML",
+        "Retrofit",
+        "Glide",
+        "Firebase Authentication",
+        "Google Maps"
+      ],
+      "publishedDate": "2025-11-02",
+      "completionDate": null,
+      "skills": [
+        "برمجة أندرويد",
+        "XML",
+        "firebase",
+        "واجهة برمجة التطبيقات",
+        "أندرويد ستوديو",
+        "خرائط جوجل",
+        "كوتلن",
+        "تطوير التطبيقات",
+        "تصميم تطبيقات الجوال"
+      ],
+      "proposedFilters": [
+        "Android"
+      ],
+      "cover": "06-corners/cover.jpg",
+      "detailImages": [
+        "06-corners/detail-01-menu.jpg",
+        "06-corners/detail-02-onboarding.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c2999f8a/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c29d2c28/detail-02-onboarding.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2a08652/detail-01-menu.jpg"
+      ]
+    },
+    {
+      "order": 7,
+      "mostaqlId": "2990799",
+      "url": "https://mostaql.com/portfolio/2990799-تطوير-نظام-لتحليل-المستندات-السحابية-باستخدام-fastapi",
+      "workingTitleEn": "Cloud Document Analyzer",
+      "titleAr": "تطوير نظام لتحليل المستندات السحابية باستخدام FastAPI",
+      "descriptionAr": "نظام ويب لرفع المستندات واستخلاص البيانات منها والبحث في محتواها وتصنيفها.\n\nطوّرت النظام باستخدام FastAPI، ونظّمت مسارات رفع المستندات والبحث والتصنيف ضمن بنية قابلة للتوسّع والتكامل.\n\nأبرز خصائص المشروع:\n\n- رفع المستندات من خلال واجهة تدعم السحب والإفلات.\n\n- استخلاص البيانات والبحث في محتوى المستندات.\n\n- تصنيف المستندات وعرض ملخص للتصنيفات.\n\n- عرض مؤشرات المستندات في لوحة التحكم.\n\nالتقنيات المستخدمة:\n\nPython, FastAPI, Firebase, Cloud Firestore, Bootstrap 5, Chart.js, scikit-learn.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Firebase",
+        "Cloud Firestore",
+        "Bootstrap 5",
+        "Chart.js",
+        "scikit-learn"
+      ],
+      "publishedDate": "2025-08-02",
+      "completionDate": null,
+      "skills": [
+        "CSS",
+        "تعلم الآلة",
+        "HTML",
+        "جافا سكريبت",
+        "بايثون",
+        "CSS3",
+        "firebase",
+        "واجهة برمجة التطبيقات",
+        "Firebase Cloud Firestore",
+        "بوتستراب 5",
+        "FastAPI"
+      ],
+      "proposedFilters": [
+        "Web",
+        "Backend & APIs"
+      ],
+      "cover": "07-cloud-analyzer/cover.jpg",
+      "detailImages": [
+        "07-cloud-analyzer/detail-01-upload-and-search.jpg",
+        "07-cloud-analyzer/detail-02-classification.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c2e73191/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2eb53bf/detail-01-upload-and-search.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2eec07b/detail-02-classification.jpg"
+      ]
+    },
+    {
+      "order": 8,
+      "mostaqlId": "2990872",
+      "url": "https://mostaql.com/portfolio/2990872-cryptotracker-تطوير-تطبيق-أندرويد-لمتابعة-أسعار-العملات-الرقمية",
+      "workingTitleEn": "CryptoTracker",
+      "titleAr": "CryptoTracker: تطوير تطبيق أندرويد لمتابعة أسعار العملات الرقمية",
+      "descriptionAr": "تطبيق أندرويد يعرض أسعار العملات الرقمية وتغيّراتها، ويتيح استعراض بياناتها التاريخية عبر رسوم بيانية تفاعلية.\n\nطوّرت التطبيق باستخدام Kotlin وKtor لجلب بيانات CoinCap، ونظّمت المشروع وفق Clean Architecture وMVVM مع فصل طبقات البيانات والمجال والعرض.\n\nأبرز خصائص المشروع:\n\n- عرض أسعار العملات الرقمية وتغيّرها في قائمة واحدة.\n\n- استعراض سجل الأسعار عبر رسوم بيانية تفاعلية.\n\n- عرض واجهة التطبيق بالوضعين الفاتح والداكن.\n\nالتقنيات المستخدمة:\n\nKotlin, Ktor, CoinCap API, Clean Architecture, MVVM, Koin.",
+      "technologies": [
+        "Kotlin",
+        "Ktor",
+        "CoinCap API",
+        "Clean Architecture",
+        "MVVM",
+        "Koin"
+      ],
+      "publishedDate": "2025-08-02",
+      "completionDate": null,
+      "skills": [
+        "برمجة أندرويد",
+        "واجهة برمجة التطبيقات",
+        "أندرويد ستوديو",
+        "كوتلن",
+        "MVVM",
+        "تطوير التطبيقات"
+      ],
+      "proposedFilters": [
+        "Android"
+      ],
+      "cover": "08-cryptotracker/cover.jpg",
+      "detailImages": [
+        "08-cryptotracker/detail-01-dark-mode.jpg",
+        "08-cryptotracker/detail-02-light-mode.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c29a0b75/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c29debe1/detail-02-light-mode.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2a2f754/detail-01-dark-mode.jpg"
+      ]
+    },
+    {
+      "order": 9,
+      "mostaqlId": "2990778",
+      "url": "https://mostaql.com/portfolio/2990778-gotech-تطوير-صفحة-هبوط-متجاوبة-لخدمات-شركة-تقنية",
+      "workingTitleEn": "GoTech",
+      "titleAr": "GoTech: تطوير صفحة هبوط متجاوبة لخدمات شركة تقنية",
+      "descriptionAr": "صفحة هبوط تعرّف الزائر بالشركة وخدماتها وتوفر نموذجًا للتواصل.\n\nطوّرت الصفحة باستخدام HTML وCSS وJavaScript وBootstrap، مع توزيع المحتوى إلى أقسام واضحة وتكييف التصميم مع أحجام الشاشات المختلفة.\n\nأبرز خصائص المشروع:\n\n- قسم رئيسي يعرّف بالشركة ويوجّه الزائر إلى الخدمات والتواصل.\n\n- عرض الخدمات ونقاط تميّز الشركة عبر بطاقات موجزة.\n\n- نموذج تواصل للاستفسارات.\n\nالتقنيات المستخدمة:\n\nHTML, CSS, JavaScript, Bootstrap.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "publishedDate": "2025-08-02",
+      "completionDate": null,
+      "skills": [
+        "بوتستراب",
+        "CSS",
+        "تصميم موقع إلكتروني",
+        "HTML",
+        "جافا سكريبت",
+        "CSS3"
+      ],
+      "proposedFilters": [
+        "Web"
+      ],
+      "cover": "09-gotech/cover.jpg",
+      "detailImages": [
+        "09-gotech/detail-01-services.jpg",
+        "09-gotech/detail-02-contact.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b106c29c2dd6/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2a05d27/detail-02-contact.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b106c2a32d29/detail-01-services.jpg"
+      ]
+    },
+    {
+      "order": 10,
+      "mostaqlId": "3202359",
+      "url": "https://mostaql.com/portfolio/3202359-classimax-تطوير-دليل-متاجر-ولوحة-تحكم-باستخدام-php",
+      "workingTitleEn": "Classimax",
+      "titleAr": "Classimax: تطوير دليل متاجر ولوحة تحكم باستخدام PHP",
+      "descriptionAr": "منصة ويب متعددة المتاجر تتيح للزوار البحث عن المتاجر وتصفحها حسب الفئة، والاطلاع على تفاصيلها وتقييمها.\n\nطوّرت البنية الخلفية باستخدام PHP الخام، وربطت واجهة عرض المتاجر ولوحة الإدارة بقاعدة بيانات MariaDB، ونظّمت وصول المشرفين إلى لوحة التحكم عبر تسجيل الدخول.\n\nأبرز خصائص المشروع:\n\n- عرض المتاجر في دليل قابل للبحث والتصفية حسب الفئة.\n\n- عرض صفحة مستقلة لكل متجر تتيح للزوار الاطلاع على تفاصيله وتقييمه.\n\n- إضافة المتاجر والتصنيفات وتعديلها وحذفها من لوحة التحكم.\n\n- عرض إحصاءات المتاجر والتصنيفات ومتابعة تقييمات المتاجر من لوحة الإدارة.\n\nالتقنيات المستخدمة:\n\nCore PHP, MariaDB, SQL, HTML, CSS, JavaScript, Bootstrap, SB Admin 2.",
+      "technologies": [
+        "Core PHP",
+        "MariaDB",
+        "SQL",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap",
+        "SB Admin 2"
+      ],
+      "publishedDate": "2025-11-02",
+      "completionDate": null,
+      "skills": [
+        "بوتستراب",
+        "CSS",
+        "إدارة قواعد البيانات",
+        "HTML",
+        "جافا سكريبت",
+        "MariaDB",
+        "PHP",
+        "SQL",
+        "Back End",
+        "تطوير الويب الكامل"
+      ],
+      "proposedFilters": [
+        "Web",
+        "Backend & APIs"
+      ],
+      "cover": "10-classimax/cover.jpg",
+      "detailImages": [
+        "10-classimax/detail-01-marketplace.jpg",
+        "10-classimax/detail-02-admin.jpg"
+      ],
+      "publishedMedia": [
+        "https://ms.hsoubcdn.com/uploads/thumbnails/1039720/6b1074b3b00f0/cover.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b1074b3f1356/detail-02-admin.jpg",
+        "https://ms.hsoubcdn.com/uploads/portfolios/1039720/6b1074b423132/detail-01-marketplace.jpg"
+      ]
+    }
+  ]
+}

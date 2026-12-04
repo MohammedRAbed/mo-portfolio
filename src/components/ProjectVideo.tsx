@@ -4,11 +4,10 @@ import { ArrowUpRight, Play, X } from "lucide-react";
 import { useId, useRef, useState } from "react";
 import type { VideoLabels } from "@/data/portfolioCopy";
 
-export default function ProjectVideo({ title, videoId, labels, triggerId }: {
+export default function ProjectVideo({ title, videoId, labels }: {
     title: string;
     videoId: string;
     labels: VideoLabels;
-    triggerId?: string;
 }) {
     const dialogRef = useRef<HTMLDialogElement>(null);
     const titleId = useId();
@@ -16,7 +15,7 @@ export default function ProjectVideo({ title, videoId, labels, triggerId }: {
 
     return (
         <>
-            <button type="button" id={triggerId} className="gallery-trigger" aria-haspopup="dialog" onClick={() => {
+            <button type="button" className="gallery-trigger" aria-haspopup="dialog" onClick={() => {
                 dialogRef.current?.showModal();
                 setIsOpen(true);
             }}>

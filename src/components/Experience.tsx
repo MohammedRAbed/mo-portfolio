@@ -1,5 +1,5 @@
-import { BriefcaseBusiness } from "lucide-react";
-import DisclosureIcon from "./DisclosureIcon";
+import ExperienceDisclosure from "./ExperienceDisclosure";
+import SkillChips from "./SkillChips";
 import { experience } from "@/data/experience";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { formatMonth, formatNumber, type Locale } from "@/lib/locale";
@@ -9,7 +9,7 @@ export default function Experience({ locale }: { locale: Locale }) {
 
     return (
         <section id="experience" className="history-section">
-            <div className="wrap section experience-layout">
+            <div className="wrap section">
                 <div className="experience-heading" data-reveal>
                     <h2>{text.heading[0]} <em>{text.heading[1]}</em></h2>
                     <p className="label section-caption">{text.caption}</p>
@@ -20,8 +20,9 @@ export default function Experience({ locale }: { locale: Locale }) {
                         return (
                             <li key={job.id} className="timeline-entry" data-reveal>
                                 <time className="timeline-year" dateTime={year}>{formatNumber(Number(year), locale)}</time>
-                                <details className="timeline-role">
-                                    <summary>
+                                <ExperienceDisclosure id={`experience-${job.id}-details`}
+                                    skills={<SkillChips skills={job.skills} label={portfolioCopy[locale].projects.skills} />}
+                                    summary={
                                         <span className="job-summary">
                                             <span className="job-type label">{text[job.type]}</span>
                                             <span className="job-title">{job.role[locale]}</span>
@@ -36,19 +37,15 @@ export default function Experience({ locale }: { locale: Locale }) {
                                                 ))}
                                             </span>
                                         </span>
-                                        <DisclosureIcon />
-                                    </summary>
+                                    }>
                                     <ul className="notes-list">
                                         {job.details.map((detail) => <li key={detail.en}>{detail[locale]}</li>)}
                                     </ul>
-                                </details>
+                                </ExperienceDisclosure>
                             </li>
                         );
                     })}
                 </ol>
-                <span className="experience-mark" aria-hidden="true">
-                    <BriefcaseBusiness strokeWidth={1.1} />
-                </span>
             </div>
         </section>
     );

@@ -2,33 +2,59 @@ import type { Localized } from "@/lib/locale";
 
 type Screenshot = { file: string; caption: Localized };
 
-export const projectScreenshots = {
+const mostaqlScreenshots = {
     "samir-mansour": [
-        { file: "01-storefront", caption: { en: "Bookshop homepage", ar: "الصفحة الرئيسية للمكتبة" } },
-        { file: "02-featured-books", caption: { en: "Featured and discounted books", ar: "الكتب المميزة والعروض" } },
-        { file: "03-catalog", caption: { en: "Book catalog and filters", ar: "فهرس الكتب وخيارات التصفية" } },
-        { file: "04-book-details", caption: { en: "Book details and purchase options", ar: "تفاصيل الكتاب وخيارات الشراء" } },
-        { file: "05-category", caption: { en: "Novels and literature category", ar: "قسم الروايات والأدب" } },
-        { file: "06-about", caption: { en: "About the bookshop", ar: "نبذة عن المكتبة" } },
-        { file: "07-book-request", caption: { en: "Book request form", ar: "نموذج طلب كتاب" } },
-        { file: "08-author-directory", caption: { en: "Author directory", ar: "دليل المؤلفين" } },
+        { file: "detail-01-catalog", caption: { en: "Catalog and browsing", ar: "فهرس الكتب والتصفّح" } },
+        { file: "detail-02-book", caption: { en: "Book details and purchase options", ar: "تفاصيل الكتاب وخيارات الشراء" } },
+        { file: "detail-03-community", caption: { en: "Readers and community", ar: "القرّاء والمجتمع" } },
     ],
-    elyaa: [
-        { file: "01-storefront", caption: { en: "Marketplace homepage", ar: "الصفحة الرئيسية للمتجر" } },
-        { file: "02-markets", caption: { en: "Old City market directory", ar: "دليل أسواق البلدة القديمة" } },
-        { file: "03-market-page", caption: { en: "Individual market page and its merchants", ar: "صفحة أحد الأسواق وتجارها" } },
-        { file: "04-product-catalog", caption: { en: "Product catalog", ar: "دليل المنتجات" } },
-        { file: "05-product-details", caption: { en: "Product details and options", ar: "تفاصيل المنتج وخياراته" } },
-        { file: "06-featured-products", caption: { en: "Featured products", ar: "المنتجات المميزة" } },
-        { file: "07-reviews", caption: { en: "Customer reviews", ar: "آراء العملاء" } },
-        { file: "08-vendor-dashboard", caption: { en: "Vendor dashboard", ar: "لوحة تحكّم البائع" } },
-        { file: "09-contact", caption: { en: "Marketplace contact page", ar: "صفحة التواصل مع المتجر" } },
+    "elyaa": [
+        { file: "detail-01-products", caption: { en: "Product listings", ar: "قوائم المنتجات" } },
+        { file: "detail-02-shops", caption: { en: "Merchant storefronts", ar: "واجهات متاجر التجّار" } },
+        { file: "detail-03-vendor-admin", caption: { en: "Vendor administration", ar: "لوحة إدارة البائع" } },
+    ],
+    "luqta": [
+        { file: "detail-01-browse", caption: { en: "Browsing and discovery", ar: "تصفّح المنتجات واكتشافها" } },
+        { file: "detail-02-listing-and-review", caption: { en: "Listing details and reviews", ar: "تفاصيل المنتج والتقييمات" } },
+    ],
+    "volunteers": [
+        { file: "detail-01-assignments", caption: { en: "Volunteer assignments", ar: "تكليفات المتطوّعين" } },
+        { file: "detail-02-intake-and-tasks", caption: { en: "Volunteer intake and tasks", ar: "تسجيل المتطوّعين وإدارة المهام" } },
+    ],
+    "expense": [
+        { file: "detail-01-create-and-read", caption: { en: "Create and retrieve expense records", ar: "إضافة سجلات المصروفات واسترجاعها" } },
+        { file: "detail-02-update-and-delete", caption: { en: "Update and delete expense records", ar: "تعديل سجلات المصروفات وحذفها" } },
+    ],
+    "corners": [
+        { file: "detail-01-menu", caption: { en: "Restaurant menus and orders", ar: "قوائم المطاعم والطلبات" } },
+        { file: "detail-02-onboarding", caption: { en: "App onboarding", ar: "الشاشات التعريفية بالتطبيق" } },
+    ],
+    "cloud-analyzer": [
+        { file: "detail-01-upload-and-search", caption: { en: "Document upload and search", ar: "رفع المستندات والبحث فيها" } },
+        { file: "detail-02-classification", caption: { en: "Document classification", ar: "تصنيف المستندات" } },
+    ],
+    "cryptotracker": [
+        { file: "detail-01-dark-mode", caption: { en: "Price tracking in dark mode", ar: "تتبّع الأسعار في الوضع الداكن" } },
+        { file: "detail-02-light-mode", caption: { en: "Price tracking in light mode", ar: "تتبّع الأسعار في الوضع الفاتح" } },
+    ],
+    "gotech": [
+        { file: "detail-01-services", caption: { en: "Company services", ar: "خدمات الشركة" } },
+        { file: "detail-02-contact", caption: { en: "Contact section", ar: "قسم التواصل" } },
+    ],
+    "classimax": [
+        { file: "detail-01-marketplace", caption: { en: "Store marketplace", ar: "دليل المتاجر" } },
+        { file: "detail-02-admin", caption: { en: "Directory administration", ar: "لوحة إدارة الدليل" } },
     ],
 } satisfies Record<string, Screenshot[]>;
 
-export type GalleryKey = keyof typeof projectScreenshots;
+export type ProjectMediaId = keyof typeof mostaqlScreenshots;
 
-export function screenshotPath(gallery: GalleryKey, file: string) {
-    const version = gallery === "samir-mansour" || gallery === "elyaa" ? "-20261122" : "";
-    return `/assets/projects/${gallery}/${file}${version}.webp`;
+export function projectCover(id: ProjectMediaId) {
+    return `/assets/projects/${id}/mostaql-cover.webp`;
+}
+
+export function projectScreenshots(id: ProjectMediaId) {
+    return mostaqlScreenshots[id].map(({ file, caption }) => ({
+        src: `/assets/projects/${id}/mostaql-${file}.webp`, caption,
+    }));
 }

@@ -33,12 +33,18 @@ export const portfolioCopy = {
             location: "Gaza, Palestine",
         },
         projects: {
-            heading: ["Featured", "Projects"],
+            heading: ["Selected", "Projects"],
             description: "Selected builds across commerce, Android, web dashboards, and backend APIs.",
             details: "Project details",
+            closeDetails: "Close details",
+            filterLabel: "Filter projects",
+            filters: { all: "All", backend: "Backend & APIs", web: "Web", android: "Android" },
+            results: "Projects shown:",
+            skills: "Skills and technologies",
+            mostaql: "View on Mostaql",
             source: "View on GitHub",
-            gallery: "View screenshots",
             gallerySuffix: "screenshots",
+            enlarge: "Enlarge screenshot",
             close: "Close gallery",
             previous: "Previous screenshot",
             next: "Next screenshot",
@@ -49,7 +55,7 @@ export const portfolioCopy = {
         },
         about: {
             heading: ["About", "Me"],
-            lead: ["I turn product ideas into", "usable systems", ", from web and mobile interfaces to backend workflows."],
+            lead: ["I help businesses and teams turn ideas on paper into", "digital products", ", bring their day-to-day operations online, and improve the systems they rely on as their needs evolve."],
             bio: "Working across the software delivery cycle, shaping requirements into clear product flows, building dependable applications, and connecting user-facing experiences with the systems that power them. My focus is practical engineering: software that is understandable, maintainable, and useful for real business needs.",
             location: "Based in Gaza, Palestine",
             graduate: "BSc Graduate",
@@ -120,9 +126,15 @@ export const portfolioCopy = {
             heading: ["مشاريع", "أعتزّ بها"],
             description: "أعمال مختارة في التجارة الإلكترونية وتطبيقات أندرويد ولوحات التحكّم والواجهات البرمجية.",
             details: "تفاصيل المشروع",
+            closeDetails: "إغلاق التفاصيل",
+            filterLabel: "تصفية المشاريع",
+            filters: { all: "الكل", backend: "الخلفية والواجهات البرمجية", web: "الويب", android: "أندرويد" },
+            results: "المشاريع المعروضة:",
+            skills: "المهارات والتقنيات",
+            mostaql: "عرض على مستقل",
             source: "عرض على GitHub",
-            gallery: "عرض لقطات المشروع",
             gallerySuffix: "لقطات المشروع",
+            enlarge: "تكبير اللقطة",
             close: "إغلاق المعرض",
             previous: "اللقطة السابقة",
             next: "اللقطة التالية",
@@ -133,7 +145,7 @@ export const portfolioCopy = {
         },
         about: {
             heading: ["نبذة", "عني"],
-            lead: ["أحوّل أفكار المنتجات إلى", "أنظمة قابلة للاستخدام", "، من شاشات الويب والموبايل إلى سير العمل في الأنظمة الخلفية."],
+            lead: ["أساعد الشركات وفرق العمل على تحويل أفكارها من سطورٍ على الورق إلى", "منتجاتٍ رقمية", "، ونقل أعمالها اليومية إلى الويب، وتطوير الأنظمة التي تعتمد عليها كلّما تغيّرت احتياجاتها."],
             bio: "أعمل على مختلف مراحل تطوير البرمجيات، من صياغة المتطلبات وتوضيح مسارات الاستخدام، إلى بناء التطبيقات وربط واجهاتها بالأنظمة التي تشغّلها. أهتم بهندسة برمجيات واضحة وقابلة للصيانة وتلبّي احتياجات العمل الفعلية.",
             location: "أقيم في غزة، فلسطين",
             graduate: "خريج بكالوريوس",
@@ -174,6 +186,6 @@ export const portfolioCopy = {
 } as const;
 
 type ProjectLabels = (typeof portfolioCopy)[Locale]["projects"];
-export type GalleryLabels = Pick<ProjectLabels, "gallery" | "gallerySuffix" | "close" | "previous" | "next" | "thumbnails">;
+export type GalleryLabels = Pick<ProjectLabels, "gallerySuffix" | "enlarge" | "close" | "previous" | "next" | "thumbnails">;
 export type VideoLabels = Pick<ProjectLabels, "video" | "closeVideo" | "watchOnYouTube">;
 export type ContactLabels = (typeof portfolioCopy)[Locale]["contact"];

@@ -141,13 +141,13 @@ Gloock sets names and titles. Baskervville italic gives selected words a second 
 
 ## Layout
 
-The desktop wrapper uses 89% of the viewport up to 1240px. The introduction and figure share a spread. Featured projects sit in three columns above the project archive. The biography uses up to 65 characters per line.
+The desktop wrapper uses 89% of the viewport up to 1240px. The introduction and figure share a spread. The project gallery uses three columns, two below 960px, and one below 600px. The biography uses up to 65 characters per line.
 
-The masthead switches to its compact menu at 880px. At 800px and below, stack the feature columns and place section descriptions below their titles. Skills stay in category rows. On phones up to 480px, place the skill names below their category label.
+The masthead switches to its compact menu at 880px. At 800px and below, place section descriptions below their titles. Skills stay in category rows. On phones up to 480px, place the skill names below their category label.
 
 ## Elevation & Depth
 
-Use a tonal change and a hairline to separate sections. Paper grain runs through the masthead, page, and color bands in both themes. The engraved avatar settles into place with a brief contrast change. Project covers enlarge slightly on hover inside a fixed crop.
+Use a tonal change and a hairline to separate sections. Paper grain runs through the masthead, page, and color bands in both themes. The engraved avatar settles into place with a brief contrast change. Project covers show the full image, and expanded project details sit on the sheet tone.
 
 ## Shapes
 
@@ -155,9 +155,9 @@ Primary actions, form fields, printed figures, and project covers have square co
 
 ## Components
 
-- **Project entry.** Show the cover, category and stack, title, and summary. Native disclosures reveal the role, implementation notes, and source link when available. The two client projects offer a screenshot viewer with a thumbnail strip and previous and next controls.
-- **Career timeline.** A ruled year column anchors each role. Keep the employer, engagement type, and all date ranges visible when the implementation notes are collapsed.
+- **Project entry.** Show the cover, category, title, summary, and primary technology. The filter row preserves the project order. One full-width disclosure per row shows the selected project’s notes, skill chips, links, and captioned screenshots. Open a screenshot in the viewer for enlargement and keyboard navigation.
+- **Career timeline.** A ruled year column anchors each role. Keep the employer, engagement type, date ranges, and skill chips visible when the implementation notes are collapsed.
 - **Buttons.** Fill the primary action with claret. Use a single dark rule around the secondary action. A rise of two pixels acknowledges hover.
 - **Masthead.** Keep the wordmark, section links, language switch, theme switch, and résumé link together. Navigation links gain a short underline on hover and keyboard focus.
 - **Form.** Use warm text on the dark band, a visible label above every field, and a pale submit button. Focus uses a contrasting outline.
-- **Motion.** Hero copy enters over 750ms and the engraved portrait takes 850ms. A brief reveal follows the first scroll into each section. The gallery opens over 340ms and closes over 200ms. Browsers that support intrinsic size interpolation animate disclosure height over 340ms. Reduced motion keeps the same controls and skips the travel.
+- **Motion.** Hero copy enters over 750ms and the engraved portrait takes 850ms. A brief reveal follows the first scroll into each section. The screenshot viewer opens over 340ms and closes over 200ms. Project and experience disclosures animate their grid rows over 340ms. Reduced motion keeps the same controls and skips the travel.
