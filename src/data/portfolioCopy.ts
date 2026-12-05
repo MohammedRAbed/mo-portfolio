@@ -9,6 +9,7 @@ export const portfolioCopy = {
             description: "Mohammed Abed’s portfolio of Laravel and PHP backends, WordPress commerce platforms, and Android applications.",
         },
         skip: "Skip to content",
+        scroll: { position: "Page scroll position", backToTop: "Back to top" },
         brand: { name: "Mohammed", home: "Mohammed.dev home", initial: "M" },
         navigation: {
             label: "Main navigation",
@@ -55,7 +56,7 @@ export const portfolioCopy = {
         },
         about: {
             heading: ["About", "Me"],
-            lead: ["I help businesses and teams turn ideas on paper into", "digital products", ", bring their day-to-day operations online, and improve the systems they rely on as their needs evolve."],
+            lead: ["I help businesses and individuals digitize their", "projects and products", " and improve their systems as needed."],
             bio: "Working across the software delivery cycle, shaping requirements into clear product flows, building dependable applications, and connecting user-facing experiences with the systems that power them. My focus is practical engineering: software that is understandable, maintainable, and useful for real business needs.",
             location: "Based in Gaza, Palestine",
             graduate: "BSc Graduate",
@@ -75,7 +76,7 @@ export const portfolioCopy = {
         },
         education: { heading: "Education", caption: "Academic Background" },
         contact: {
-            heading: ["Still on", "paper?"],
+            heading: [{ text: "Still on ", accent: false }, { text: "paper?", accent: true }],
             description: "I'm currently available for freelance work or full-time opportunities. If you have a project that needs some creative touch, or just want to say hi, feel free to drop me a message.",
             legend: "Contact",
             name: "Name",
@@ -99,6 +100,7 @@ export const portfolioCopy = {
             description: "معرض أعمال محمد عابد في تطوير الأنظمة الخلفية باستخدام Laravel وPHP، ومتاجر WordPress، وتطبيقات Android.",
         },
         skip: "انتقل إلى المحتوى",
+        scroll: { position: "موضع التمرير في الصفحة", backToTop: "العودة إلى الأعلى" },
         brand: { name: "محمد", home: "الصفحة الرئيسية لمحمد عابد", initial: "م" },
         navigation: {
             label: "التنقّل الرئيسي",
@@ -145,7 +147,7 @@ export const portfolioCopy = {
         },
         about: {
             heading: ["نبذة", "عني"],
-            lead: ["أساعد الشركات وفرق العمل على تحويل أفكارها من سطورٍ على الورق إلى", "منتجاتٍ رقمية", "، ونقل أعمالها اليومية إلى الويب، وتطوير الأنظمة التي تعتمد عليها كلّما تغيّرت احتياجاتها."],
+            lead: ["أساعد الشركات والأفراد على رقمنة", "مشاريعهم ومنتجاتهم", "، مع تطوير أنظمتهم عند الحاجة."],
             bio: "أعمل على مختلف مراحل تطوير البرمجيات، من صياغة المتطلبات وتوضيح مسارات الاستخدام، إلى بناء التطبيقات وربط واجهاتها بالأنظمة التي تشغّلها. أهتم بهندسة برمجيات واضحة وقابلة للصيانة وتلبّي احتياجات العمل الفعلية.",
             location: "أقيم في غزة، فلسطين",
             graduate: "خريج بكالوريوس",
@@ -165,7 +167,13 @@ export const portfolioCopy = {
         },
         education: { heading: "التعليم", caption: "الخلفية الأكاديمية" },
         contact: {
-            heading: ["عندك فكرة", "أو مشروع؟"],
+            heading: [
+                { text: "عندك ", accent: false },
+                { text: "فكرة", accent: true },
+                { text: " أو ", accent: false },
+                { text: "مشروع", accent: true },
+                { text: "؟", accent: false },
+            ],
             description: "أنا متاح حاليًا للعمل الحر أو للعمل بدوام كامل. إذا كان لديك مشروع يحتاج إلى لمسة إبداعية، أو أردت إلقاء التحية، أرسل لي رسالة.",
             legend: "تواصل معي",
             name: "الاسم",

@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ScrollControls from "@/components/ScrollControls";
 import { Providers } from "@/components/Providers";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { portfolioData } from "@/data/portfolioData";
@@ -24,12 +25,13 @@ export function portfolioMetadata(locale: Locale): Metadata {
 export default function PortfolioLayout({ children, locale }: { children: React.ReactNode; locale: Locale }) {
     return (
         <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"} suppressHydrationWarning className={fonts}>
-            <body>
+            <body id="top">
                 <Providers>
                     <a className="skip-link" href="#main">{portfolioCopy[locale].skip}</a>
                     <Navbar locale={locale} resumeUrl={portfolioData.personalInfo.resumeUrl} />
                     <main id="main">{children}</main>
                     <Footer locale={locale} />
+                    <ScrollControls backToTopLabel={portfolioCopy[locale].scroll.backToTop} />
                 </Providers>
             </body>
         </html>

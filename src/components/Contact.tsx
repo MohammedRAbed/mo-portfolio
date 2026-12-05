@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { Linkedin, Mail, Send } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { sendEmail } from "@/app/actions/sendEmail";
@@ -46,7 +46,11 @@ export default function Contact({ locale, text, links, channelNames }: {
         <section id="contact" className="contact-section">
             <div className="wrap section contact-layout">
                 <div data-reveal>
-                    <h2>{text.heading[0]} <em>{text.heading[1]}</em></h2>
+                    <h2>
+                        {text.heading.map(({ text, accent }) => (
+                            accent ? <em key={text}>{text}</em> : <Fragment key={text}>{text}</Fragment>
+                        ))}
+                    </h2>
                     <p>{text.description}</p>
                     <div className="socials">
                         {contactChannels.map((channel) => {

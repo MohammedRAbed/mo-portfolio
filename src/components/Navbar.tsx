@@ -16,7 +16,7 @@ export default function Navbar({ locale, resumeUrl }: { locale: Locale; resumeUr
     const [open, setOpen] = useState(false);
     const menuButton = useRef<HTMLButtonElement>(null);
     const firstLink = useRef<HTMLAnchorElement>(null);
-    const { navigation: text } = portfolioCopy[locale];
+    const { navigation: text, scroll } = portfolioCopy[locale];
 
     useEffect(() => {
         if (open) firstLink.current?.focus();
@@ -72,6 +72,7 @@ export default function Navbar({ locale, resumeUrl }: { locale: Locale; resumeUr
                     </button>
                 </div>
             </div>
+            <progress className="page-scroll-progress" max={100} aria-label={scroll.position} />
         </header>
     );
 }

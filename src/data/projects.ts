@@ -128,20 +128,6 @@ export const projects: Project[] = [
       ],
     },
     {
-      id: "cryptotracker",
-      groups: ["android"],
-      mostaqlUrl: "https://mostaql.com/portfolio/2990872-cryptotracker-تطوير-تطبيق-أندرويد-لمتابعة-أسعار-العملات-الرقمية",
-      title: { en: "CryptoTracker", ar: "CryptoTracker" },
-      category: { en: "Android price tracking", ar: "تتبّع الأسعار على أندرويد" },
-      role: { en: "Android Developer", ar: "مطوّر أندرويد" },
-      description: { en: "An Android app for tracking cryptocurrency prices and exploring their history through interactive charts.", ar: "تطبيق أندرويد لمتابعة أسعار العملات الرقمية واستعراض تاريخها عبر رسوم بيانية تفاعلية." },
-      techStack: ["Kotlin", "Ktor", "CoinCap API", "Clean Architecture", "MVVM", "Koin"],
-      details: [
-        { en: "Integrated CoinCap data with Ktor for live prices, price changes, and historical charts.", ar: "ربطت بيانات CoinCap باستخدام Ktor لعرض الأسعار وتغيّراتها والرسوم البيانية التاريخية." },
-        { en: "Separated data, domain, and presentation layers using Clean Architecture and MVVM.", ar: "فصلت طبقات البيانات والمجال والعرض باستخدام Clean Architecture ونمط MVVM." },
-      ],
-    },
-    {
       id: "gotech",
       groups: ["web"],
       mostaqlUrl: "https://mostaql.com/portfolio/2990778-gotech-تطوير-صفحة-هبوط-متجاوبة-لخدمات-شركة-تقنية",

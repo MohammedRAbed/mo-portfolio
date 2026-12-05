@@ -25,7 +25,7 @@ export const portfolioData = {
       period: [2021, 2025],
     },
     {
-      degree: { en: "High School of Mobile Apps Development", ar: "الثانوية العامة في تطوير تطبيقات الجوّال" },
+      degree: { en: "High School of Mobile Apps Development", ar: "الثانوية العامة في تطوير تطبيقات الموبايل" },
       institution: { en: "Soaad Al-Sabbah Secondary School", ar: "مدرسة سعاد الصباح الثانوية" },
       period: [2019, 2021],
     },

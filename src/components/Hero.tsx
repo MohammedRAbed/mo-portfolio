@@ -14,7 +14,7 @@ export default function Hero({ locale }: { locale: Locale }) {
         <section className="hero" aria-labelledby="portfolio-title">
             <div className="wrap hero-layout">
                 <div className="intro">
-                    <span className="availability label"><i aria-hidden="true" />{text.availability}</span>
+                    <span className="hero-location"><MapPin size={14} aria-hidden="true" />{text.location}</span>
                     <h1 id="portfolio-title">{text.firstName}{locale === "ar" ? " " : <br />}<em>{text.lastName}</em></h1>
                     <p className="role-line">
                         {locale === "ar" ? (
@@ -32,9 +32,14 @@ export default function Hero({ locale }: { locale: Locale }) {
                     </div>
                 </div>
                 <figure className="hero-portrait">
-                    <DevMarks />
-                    <Image src={personalInfo.avatarImage} alt={text.avatar} width={800} height={1000}
-                        sizes="(min-width: 801px) 350px, (min-width: 481px) 275px, 237px" preload fetchPriority="high" />
+                    <figcaption className="availability-wrap availability label">
+                        <i aria-hidden="true" />{text.availability}
+                    </figcaption>
+                    <div className="hero-portrait-art">
+                        <DevMarks />
+                        <Image src={personalInfo.avatarImage} alt={text.avatar} width={800} height={1000}
+                            sizes="(min-width: 801px) 350px, (min-width: 481px) 275px, 237px" preload fetchPriority="high" />
+                    </div>
                 </figure>
             </div>
             <div className="specialties">
@@ -42,7 +47,6 @@ export default function Hero({ locale }: { locale: Locale }) {
                     <span lang="en" dir="ltr"><SiLaravel />Laravel <b>/</b> <SiPhp />PHP</span>
                     <span lang="en" dir="ltr"><SiWordpress />WordPress</span>
                     <span lang="en" dir="ltr"><SiAndroid />Android</span>
-                    <span className="location"><MapPin size={14} />{text.location}</span>
                 </div>
             </div>
         </section>

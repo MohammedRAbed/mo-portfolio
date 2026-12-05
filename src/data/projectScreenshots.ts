@@ -23,9 +23,6 @@ import cornersOnboarding from "../../public/assets/projects/corners/mostaql-deta
 import cloudAnalyzerCover from "../../public/assets/projects/cloud-analyzer/mostaql-cover.webp";
 import cloudAnalyzerUploadAndSearch from "../../public/assets/projects/cloud-analyzer/mostaql-detail-01-upload-and-search.webp";
 import cloudAnalyzerClassification from "../../public/assets/projects/cloud-analyzer/mostaql-detail-02-classification.webp";
-import cryptotrackerCover from "../../public/assets/projects/cryptotracker/mostaql-cover.webp";
-import cryptotrackerDarkMode from "../../public/assets/projects/cryptotracker/mostaql-detail-01-dark-mode.webp";
-import cryptotrackerLightMode from "../../public/assets/projects/cryptotracker/mostaql-detail-02-light-mode.webp";
 import gotechCover from "../../public/assets/projects/gotech/mostaql-cover.webp";
 import gotechServices from "../../public/assets/projects/gotech/mostaql-detail-01-services.webp";
 import gotechContact from "../../public/assets/projects/gotech/mostaql-detail-02-contact.webp";
@@ -85,13 +82,6 @@ const projectMedia = {
         screenshots: [
             { image: cloudAnalyzerUploadAndSearch, caption: { en: "Document upload and search", ar: "رفع المستندات والبحث فيها" } },
             { image: cloudAnalyzerClassification, caption: { en: "Document classification", ar: "تصنيف المستندات" } },
-        ],
-    },
-    "cryptotracker": {
-        cover: cryptotrackerCover,
-        screenshots: [
-            { image: cryptotrackerDarkMode, caption: { en: "Price tracking in dark mode", ar: "تتبّع الأسعار في الوضع الداكن" } },
-            { image: cryptotrackerLightMode, caption: { en: "Price tracking in light mode", ar: "تتبّع الأسعار في الوضع الفاتح" } },
         ],
     },
     "gotech": {

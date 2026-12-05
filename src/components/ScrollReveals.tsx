@@ -33,7 +33,7 @@ export default function ScrollReveals() {
                 }
                 observer.unobserve(entry.target);
             }
-        }, { rootMargin: "0px 0px -72px 0px" });
+        });
 
         function revealOnFocus(event: FocusEvent) {
             if (!(event.target instanceof Element)) return;
