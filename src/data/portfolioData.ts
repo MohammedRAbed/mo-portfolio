@@ -3,7 +3,6 @@ export const portfolioData = {
     name: "Mohammed Abed",
     resumeUrl: "/assets/docs/mohammed-abed-cv.pdf",
     avatarImage: "/assets/images/engraved-avatar.webp",
-    aboutImage: "/assets/images/about-avatar.webp",
     socials: {
       Email: "mailto:abedmohammed2004@gmail.com",
       LinkedIn: "https://linkedin.com/in/mohammed-r-abed",

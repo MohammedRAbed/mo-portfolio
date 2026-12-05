@@ -2,11 +2,12 @@
 
 import Image from "next/image";
 import { ArrowUpRight, Minus } from "lucide-react";
-import { Fragment, useEffect, useState, useSyncExternalStore } from "react";
+import { Fragment, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { projectFilters, projects, type Project, type ProjectFilter } from "@/data/projects";
 import { projectCover, projectScreenshots } from "@/data/projectScreenshots";
 import { formatNumber, type Locale } from "@/lib/locale";
+import { galleryImageSizes, preloadProjectImage, screenshotSizes } from "@/lib/projectImageLoading";
 import DisclosureIcon from "./DisclosureIcon";
 import DisclosurePanel from "./DisclosurePanel";
 import ProjectGallery from "./ProjectGallery";
@@ -71,19 +72,36 @@ function ProjectNotes({ project, locale, onClose }: { project: Project; locale: 
                 </div>
             </div>
             <ProjectGallery title={title} locale={locale} labels={text}
-                slides={projectScreenshots(project.id).map(({ src, caption }) => ({ src, caption: caption[locale] }))} />
+                slides={projectScreenshots(project.id).map(({ image, caption }) => ({ image, caption: caption[locale] }))} />
         </div>
     );
 }
 
 export default function ProjectGrid({ locale }: { locale: Locale }) {
     const text = portfolioCopy[locale].projects;
+    const gridRef = useRef<HTMLDivElement>(null);
     const columns = useSyncExternalStore(subscribeToColumns, getColumns, () => 3);
     const [filter, setFilter] = useState<ProjectFilter>("all");
     const [expandedId, setExpandedId] = useState<Project["id"]>();
     // Keep the last content in each row available for its closing transition.
     const [recentProjects, setRecentProjects] = useState<Project[]>([]);
     const visibleProjects = projects.filter((project) => matchesFilter(project, filter));
+
+    useEffect(() => {
+        if (!("IntersectionObserver" in window)) return;
+
+        const observer = new IntersectionObserver((entries) => {
+            for (const { target, isIntersecting } of entries) {
+                if (!isIntersecting) continue;
+                const source = target.getAttribute("data-first-screenshot");
+                if (source) preloadProjectImage(source, screenshotSizes);
+                observer.unobserve(target);
+            }
+        }, { rootMargin: "500px 0px" });
+
+        gridRef.current?.querySelectorAll("[data-first-screenshot]").forEach((card) => observer.observe(card));
+        return () => observer.disconnect();
+    }, [filter]);
 
     useEffect(() => {
         if (!expandedId) return;
@@ -101,6 +119,7 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
             setExpandedId(undefined);
             return;
         }
+        preloadProjectImage(projectScreenshots(project.id)[0].image.src, galleryImageSizes);
         setRecentProjects((recent) => [project, ...recent.filter(({ id }) => id !== project.id)]);
         setExpandedId(project.id);
     }
@@ -120,7 +139,7 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
                 ))}
             </div>
             <p className="sr-only" aria-live="polite">{text.results} {formatNumber(visibleProjects.length, locale)}</p>
-            <div className="project-grid">
+            <div className="project-grid" ref={gridRef}>
                 {visibleProjects.map((project, index) => {
                     const firstInRow = index - (index % columns);
                     const lastInRow = Math.min(firstInRow + columns, visibleProjects.length) - 1;
@@ -132,9 +151,10 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
 
                     return (
                         <Fragment key={project.id}>
-                            <article className="project-feature">
+                            <article className="project-feature" data-first-screenshot={projectScreenshots(project.id)[0].image.src}>
                                 <div className="project-cover">
-                                    <Image src={projectCover(project.id)} alt="" fill sizes={coverSizes} />
+                                    <Image src={projectCover(project.id)} alt="" fill sizes={coverSizes}
+                                        loading="eager" fetchPriority="low" placeholder="blur" />
                                 </div>
                                 <div className="project-meta">
                                     <span className="label">{project.category[locale]}</span>

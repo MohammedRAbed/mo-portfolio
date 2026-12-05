@@ -1,12 +1,13 @@
 "use client";
 
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
 import { ArrowLeft, ArrowRight, Maximize, X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import type { GalleryLabels } from "@/data/portfolioCopy";
 import { formatNumber, type Locale } from "@/lib/locale";
+import { galleryImageSizes, preloadProjectImage, screenshotSizes } from "@/lib/projectImageLoading";
 
-type Slide = { src: string; caption: string };
+type Slide = { image: StaticImageData; caption: string };
 
 export default function ProjectGallery({ title, slides, labels, locale }: {
     title: string;
@@ -33,6 +34,13 @@ export default function ProjectGallery({ title, slides, labels, locale }: {
 
     useEffect(() => {
         if (!dialogRef.current?.open) return;
+
+        const previous = (index - 1 + slides.length) % slides.length;
+        const next = (index + 1) % slides.length;
+        for (const neighbor of new Set([previous, next])) {
+            if (neighbor !== index) preloadProjectImage(slides[neighbor].image.src, galleryImageSizes);
+        }
+
         const strip = thumbnailStrip.current;
         const thumbnail = strip?.children[index];
         if (!strip || !thumbnail) return;
@@ -40,16 +48,21 @@ export default function ProjectGallery({ title, slides, labels, locale }: {
         const image = thumbnail.getBoundingClientRect();
         const offset = Math.min(0, image.left - viewport.left) + Math.max(0, image.right - viewport.right);
         strip.scrollBy({ left: offset });
-    }, [index, hasOpened]);
+    }, [index, hasOpened, slides]);
 
     return (
         <>
             <div className="project-screenshots" role="group" aria-label={labels.gallerySuffix}>
-                {slides.map(({ src, caption }, slideIndex) => (
-                    <figure key={src}>
+                {slides.map(({ image, caption }, slideIndex) => (
+                    <figure key={image.src}>
                         <button type="button" className="screenshot-tile" aria-haspopup="dialog"
-                            aria-label={`${labels.enlarge}: ${caption}`} onClick={() => open(slideIndex)}>
-                            <Image src={src} alt="" fill sizes="(max-width: 599px) 83vw, (max-width: 1393px) 42vw, 580px" />
+                            aria-label={`${labels.enlarge}: ${caption}`} onClick={() => open(slideIndex)}
+                            onPointerEnter={(event) => {
+                                if (event.pointerType !== "touch") preloadProjectImage(image.src, galleryImageSizes);
+                            }}
+                            onFocus={() => preloadProjectImage(image.src, galleryImageSizes)}>
+                            <Image src={image} alt="" fill sizes={screenshotSizes}
+                                loading="eager" fetchPriority="low" placeholder="blur" />
                             <span className="screenshot-enlarge"><Maximize size={16} aria-hidden="true" /></span>
                         </button>
                         <figcaption>{caption}</figcaption>
@@ -78,8 +91,8 @@ export default function ProjectGallery({ title, slides, labels, locale }: {
                     <figure>
                         <div className="gallery-stage">
                             {hasOpened && (
-                                <Image key={slide.src} src={slide.src} alt="" fill loading="eager"
-                                    sizes="(min-width: 1100px) 1024px, 92vw" className="gallery-image" />
+                                <Image key={slide.image.src} src={slide.image} alt="" fill loading="eager"
+                                    sizes={galleryImageSizes} className="gallery-image" placeholder="blur" />
                             )}
                         </div>
                         <figcaption className="gallery-controls">
@@ -101,10 +114,10 @@ export default function ProjectGallery({ title, slides, labels, locale }: {
                     </figure>
                     {hasOpened && (
                         <div className="gallery-thumbnails" ref={thumbnailStrip} role="group" aria-label={labels.thumbnails}>
-                            {slides.map(({ src, caption }, slideIndex) => (
-                                <button type="button" key={src} aria-label={caption} title={caption}
+                            {slides.map(({ image, caption }, slideIndex) => (
+                                <button type="button" key={image.src} aria-label={caption} title={caption}
                                     aria-pressed={index === slideIndex} onClick={() => setIndex(slideIndex)}>
-                                    <Image src={src} alt="" fill sizes="104px" />
+                                    <Image src={image} alt="" fill sizes="104px" placeholder="blur" />
                                 </button>
                             ))}
                         </div>

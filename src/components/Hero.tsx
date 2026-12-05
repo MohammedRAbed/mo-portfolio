@@ -34,7 +34,7 @@ export default function Hero({ locale }: { locale: Locale }) {
                 <figure className="hero-portrait">
                     <DevMarks />
                     <Image src={personalInfo.avatarImage} alt={text.avatar} width={800} height={1000}
-                        sizes="(min-width: 801px) 350px, (min-width: 481px) 275px, 237px" preload />
+                        sizes="(min-width: 801px) 350px, (min-width: 481px) 275px, 237px" preload fetchPriority="high" />
                 </figure>
             </div>
             <div className="specialties">

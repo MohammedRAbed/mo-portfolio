@@ -1,11 +1,10 @@
 import Image from "next/image";
 import { Braces, MapPin } from "lucide-react";
 import { portfolioCopy } from "@/data/portfolioCopy";
-import { portfolioData } from "@/data/portfolioData";
 import type { Locale } from "@/lib/locale";
+import aboutPortrait from "../../public/assets/images/about-avatar.webp";
 
 export default function About({ locale }: { locale: Locale }) {
-    const { personalInfo } = portfolioData;
     const { about: text, hero } = portfolioCopy[locale];
 
     return (
@@ -14,7 +13,8 @@ export default function About({ locale }: { locale: Locale }) {
                 <figure className="portrait" data-reveal="print">
                     <div className="portrait-cutout">
                         <Braces className="portrait-mark" aria-hidden="true" strokeWidth={.65} />
-                        <Image src={personalInfo.aboutImage} width={720} height={720} sizes="(min-width: 801px) 30vw, 80vw" alt={hero.name} />
+                        <Image src={aboutPortrait} sizes="(min-width: 801px) 30vw, 80vw" alt={hero.name}
+                            loading="eager" fetchPriority="low" placeholder="blur" />
                     </div>
                     <figcaption><MapPin size={15} />{text.location}</figcaption>
                 </figure>
