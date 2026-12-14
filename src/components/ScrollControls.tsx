@@ -15,6 +15,9 @@ export default function ScrollControls({ backToTopLabel }: { backToTopLabel: str
         const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
         const listeners = new AbortController();
         const { signal } = listeners;
+        const anchors = Array.from(document.querySelectorAll<HTMLAnchorElement>(".nav-links a"))
+            .map(link => ({ link, section: document.getElementById(link.hash.slice(1)) }));
+        let current: HTMLAnchorElement | undefined;
         let maxScroll = 0;
         let progressFrame = 0;
         let scrollFrame = 0;
@@ -24,6 +27,14 @@ export default function ScrollControls({ backToTopLabel }: { backToTopLabel: str
             const y = window.scrollY;
             const progress = maxScroll > 0 ? Math.min(1, Math.max(0, y / maxScroll)) : 0;
             if (progressBar) progressBar.value = progress * 100;
+            const threshold = Math.max(120, window.innerHeight * .28);
+            const active = y >= maxScroll - 1 ? anchors.at(-1)?.link
+                : anchors.filter(({ section }) => section && section.getBoundingClientRect().top <= threshold).at(-1)?.link;
+            if (current !== active) {
+                current?.removeAttribute("aria-current");
+                active?.setAttribute("aria-current", "location");
+                current = active;
+            }
             topLink.toggleAttribute("data-visible", y >= Math.min(320, maxScroll / 2) && y > 0);
         };
 

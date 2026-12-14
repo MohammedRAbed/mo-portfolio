@@ -19,8 +19,10 @@ export default function ExperienceDisclosure({ id, summary, skills, children }: 
                 {summary}
                 <DisclosureIcon />
             </button>
-            {skills}
-            <DisclosurePanel id={id} open={open}>{children}</DisclosurePanel>
+            <DisclosurePanel id={id} open={open}>
+                {children}
+                {skills}
+            </DisclosurePanel>
         </div>
     );
 }

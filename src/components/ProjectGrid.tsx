@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowUpRight, Minus } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Minus } from "lucide-react";
 import { Fragment, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { projectFilters, projects, type Project, type ProjectFilter } from "@/data/projects";
@@ -17,9 +17,8 @@ import SkillChips from "./SkillChips";
 const phone = "(max-width: 599px)";
 const tablet = "(max-width: 959px)";
 const coverSizes = "(max-width: 599px) 89vw, (max-width: 959px) 44vw, (max-width: 1393px) 29vw, 392px";
-const filterCounts = Object.fromEntries(projectFilters.map((filter) =>
-    [filter, projects.filter((project) => matchesFilter(project, filter)).length]
-));
+const filters = ["featured", ...projectFilters] as const;
+const featuredCount = 3;
 
 function subscribeToColumns(update: () => void) {
     const queries = [window.matchMedia(phone), window.matchMedia(tablet)];
@@ -81,11 +80,12 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
     const text = portfolioCopy[locale].projects;
     const gridRef = useRef<HTMLDivElement>(null);
     const columns = useSyncExternalStore(subscribeToColumns, getColumns, () => 3);
-    const [filter, setFilter] = useState<ProjectFilter>("all");
+    const [filter, setFilter] = useState<ProjectFilter | "featured">("featured");
     const [expandedId, setExpandedId] = useState<Project["id"]>();
     // Keep the last content in each row available for its closing transition.
     const [recentProjects, setRecentProjects] = useState<Project[]>([]);
-    const visibleProjects = projects.filter((project) => matchesFilter(project, filter));
+    const visibleProjects = filter === "featured" ? projects.slice(0, featuredCount)
+        : projects.filter((project) => matchesFilter(project, filter));
 
     useEffect(() => {
         if (!("IntersectionObserver" in window)) return;
@@ -114,6 +114,28 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
         }
     }, [expandedId]);
 
+    function changeFilter(next: typeof filter) {
+        if (next === filter) return;
+        setFilter(next);
+        setExpandedId(undefined);
+        setRecentProjects([]);
+    }
+
+    function toggleCollection() {
+        const collapse = filter === "all";
+        changeFilter(collapse ? "featured" : "all");
+        requestAnimationFrame(() => {
+            if (collapse) {
+                document.getElementById("projects")?.scrollIntoView();
+                document.querySelector<HTMLButtonElement>(".project-filters button")?.focus({ preventScroll: true });
+            } else {
+                const next = gridRef.current?.querySelectorAll<HTMLElement>(".project-toggle")[featuredCount];
+                next?.focus({ preventScroll: true });
+                next?.closest("article")?.scrollIntoView({ block: "start" });
+            }
+        });
+    }
+
     function toggleProject(project: Project) {
         if (expandedId === project.id) {
             setExpandedId(undefined);
@@ -127,19 +149,15 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
     return (
         <>
             <div className="project-filters" role="group" aria-label={text.filterLabel}>
-                {projectFilters.map((group) => (
-                    <button key={group} type="button" aria-pressed={group === filter} onClick={() => {
-                        if (filter === group) return;
-                        setFilter(group);
-                        setExpandedId(undefined);
-                        setRecentProjects([]);
-                    }}>
-                        {text.filters[group]} <span>{formatNumber(filterCounts[group], locale)}</span>
+                {filters.map((group) => (
+                    <button key={group} type="button" aria-pressed={group === filter}
+                        onClick={() => changeFilter(group)}>
+                        {text.filters[group]}{group === "all" && <span>{formatNumber(projects.length, locale)}</span>}
                     </button>
                 ))}
             </div>
             <p className="sr-only" aria-live="polite">{text.results} {formatNumber(visibleProjects.length, locale)}</p>
-            <div className="project-grid" ref={gridRef}>
+            <div id="project-list" className="project-grid" ref={gridRef} data-reveal>
                 {visibleProjects.map((project, index) => {
                     const firstInRow = index - (index % columns);
                     const lastInRow = Math.min(firstInRow + columns, visibleProjects.length) - 1;
@@ -154,7 +172,7 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
                             <article className="project-feature" data-first-screenshot={projectScreenshots(project.id)[0].image.src}>
                                 <div className="project-cover">
                                     <Image src={projectCover(project.id)} alt="" fill sizes={coverSizes}
-                                        loading="eager" fetchPriority="low" placeholder="blur" />
+                                        loading="lazy" placeholder="blur" />
                                 </div>
                                 <div className="project-meta">
                                     <span className="label">{project.category[locale]}</span>
@@ -180,6 +198,12 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
                     );
                 })}
             </div>
+            {(filter === "all" || filter === "featured") && (
+                <button className="button secondary show-projects" type="button" aria-controls="project-list"
+                    aria-expanded={filter === "all"} onClick={toggleCollection}>
+                    {filter === "all" ? text.showLess : text.showAll} <ChevronDown size={17} />
+                </button>
+            )}
         </>
     );
 }

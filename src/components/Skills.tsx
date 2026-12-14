@@ -2,16 +2,14 @@ import { portfolioCopy } from "@/data/portfolioCopy";
 import { portfolioData } from "@/data/portfolioData";
 import { skillIcons } from "@/lib/skillIcons";
 import type { Locale } from "@/lib/locale";
+import SectionTitle from "./SectionTitle";
 
 export default function Skills({ locale }: { locale: Locale }) {
     const text = portfolioCopy[locale].skills;
 
     return (
         <section id="skills" className="wrap section">
-            <div className="section-heading" data-reveal>
-                <h2>{text.heading[0]} <em>{text.heading[1]}</em></h2>
-                <p>{text.description}</p>
-            </div>
+            <SectionTitle locale={locale} reveal>{text.heading}</SectionTitle>
             <dl className="skills-index" data-reveal>
                 {portfolioData.skills.map(({ label, items }) => (
                     <div className="skills-row" key={label.en}>

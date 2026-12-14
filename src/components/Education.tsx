@@ -1,16 +1,14 @@
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { portfolioData } from "@/data/portfolioData";
 import { formatNumber, type Locale } from "@/lib/locale";
+import SectionTitle from "./SectionTitle";
 
 export default function Education({ locale }: { locale: Locale }) {
     const text = portfolioCopy[locale].education;
 
     return (
         <section id="education" className="wrap section history">
-            <div className="education-heading" data-reveal>
-                <h2>{text.heading}</h2>
-                <p className="label section-caption">{text.caption}</p>
-            </div>
+            <SectionTitle locale={locale} reveal>{text.heading}</SectionTitle>
             <div className="history-items">
                 {portfolioData.education.map((item) => (
                     <article key={item.degree.en} data-reveal>

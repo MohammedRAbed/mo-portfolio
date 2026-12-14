@@ -14,7 +14,8 @@ export default function ScrollReveals() {
         }
 
         // Prepare only offscreen content so the first paint and restored scroll positions stay visible.
-        const belowViewport = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const belowViewport = reducedMotion.matches
             ? []
             : [...document.querySelectorAll<HTMLElement>("[data-reveal]")]
                 .filter((element) =>
@@ -27,21 +28,27 @@ export default function ScrollReveals() {
                     continue;
                 }
                 if (!entry.isIntersecting || !entry.target.hasAttribute("data-reveal-pending")) continue;
-                entry.target.removeAttribute("data-reveal-pending");
-                if (!entry.target.contains(document.activeElement)) {
-                    entry.target.setAttribute("data-entered", "");
-                }
-                observer.unobserve(entry.target);
+                reveal(entry.target, !entry.target.contains(document.activeElement));
             }
         });
+
+        function reveal(element: Element, animate: boolean) {
+            observer.unobserve(element);
+            element.removeAttribute("data-reveal-pending");
+            element.setAttribute("data-entered", animate ? "animated" : "instant");
+        }
+
+        function showRemaining() {
+            if (!reducedMotion.matches) return;
+            for (const element of belowViewport) {
+                if (element.hasAttribute("data-reveal-pending")) reveal(element, false);
+            }
+        }
 
         function revealOnFocus(event: FocusEvent) {
             if (!(event.target instanceof Element)) return;
             const element = event.target.closest("[data-reveal-pending]");
-            if (!element) return;
-
-            element.removeAttribute("data-reveal-pending");
-            observer.unobserve(element);
+            if (element) reveal(element, false);
         }
 
         if (availability) {
@@ -53,9 +60,11 @@ export default function ScrollReveals() {
             observer.observe(element);
         }
         if (belowViewport.length > 0) document.addEventListener("focusin", revealOnFocus);
+        reducedMotion.addEventListener("change", showRemaining);
 
         return () => {
             observer.disconnect();
+            reducedMotion.removeEventListener("change", showRemaining);
             document.removeEventListener("visibilitychange", syncAvailabilityPulse);
             document.removeEventListener("focusin", revealOnFocus);
             availability?.removeAttribute("data-pulsing");

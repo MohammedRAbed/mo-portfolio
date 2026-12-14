@@ -24,9 +24,9 @@ export const projects: Project[] = [
       groups: ["web", "backend"],
       mostaqlUrl: "https://mostaql.com/portfolio/3960628-تطوير-منصة-تجارة-إلكترونية-لمكتبة-سمير-منصور",
       title: { en: "Samir Mansour Bookshop", ar: "مكتبة سمير منصور" },
-      category: { en: "Book commerce", ar: "تجارة الكتب" },
+      category: { en: "E-commerce", ar: "تجارة الكتب" },
       role: { en: "Full-Stack Developer", ar: "مطوّر واجهات أمامية وخلفية" },
-      description: { en: "An Arabic bookstore connecting its catalog, checkout, and order management to a single Laravel backend.", ar: "متجر كتب عربي يربط الفهرس وإتمام الشراء وإدارة الطلبات بنظام خلفي موحّد مبني على Laravel." },
+      description: { en: "Readers can find a book and order it online. Staff can check payment and process the order in the same place they manage the catalogue.", ar: "يختار القارئ كتابه ويطلبه عبر الموقع، ويتحقّق فريق المكتبة من الدفع ويُتابع الطلب من لوحة إدارة الفهرس نفسها." },
       techStack: ["Laravel", "PHP", "PostgreSQL", "Next.js", "REST APIs", "Laravel Sanctum"],
       details: [
         { en: "Connected a Next.js storefront to Laravel and PostgreSQL APIs for the catalog, checkout, and orders.", ar: "ربطت واجهة المتجر المبنية بـ Next.js بواجهات برمجية مبنية على Laravel وPostgreSQL لإدارة الفهرس وإتمام الشراء والطلبات." },
@@ -41,7 +41,7 @@ export const projects: Project[] = [
       title: { en: "Elyaa Store", ar: "متجر إيلياء" },
       category: { en: "Marketplace", ar: "سوق إلكتروني" },
       role: { en: "WordPress Developer", ar: "مطوّر WordPress" },
-      description: { en: "A multilingual marketplace bringing independent merchants from Jerusalem’s Old City into one shared storefront.", ar: "سوق إلكتروني متعدّد اللغات يجمع التجّار المستقلين في البلدة القديمة بالقدس في واجهة متجر واحدة." },
+      description: { en: "Shoppers can browse Jerusalem’s Old City markets in several languages. Each merchant manages their own shop within the marketplace.", ar: "يتجوّل الزائر بين متاجر البلدة القديمة في القدس بلغته، ويتولّى كلّ تاجر إدارة متجره وعرض منتجاته بنفسه." },
       techStack: ["WordPress", "WooCommerce", "Dokan", "PHP", "MySQL"],
       details: [
         { en: "Customized the vendor experience so independent merchants could maintain individual storefronts.", ar: "خصّصت واجهات البائعين ليتمكّن التجّار المستقلون من إدارة متاجرهم الخاصة." },
@@ -55,7 +55,7 @@ export const projects: Project[] = [
       title: { en: "Luqta", ar: "لقطة" },
       category: { en: "Mobile App", ar: "تطبيق جوّال" },
       role: { en: "Android Engineer", ar: "مهندس أندرويد" },
-      description: { en: "Android e-commerce app for second-hand trading with secure auth, product flows, and scalable feature modules.", ar: "تطبيق تجارة إلكترونية لأندرويد لتداول المنتجات المستعملة، يتضمّن مصادقة آمنة ومسارات للمنتجات ووحدات قابلة للتوسّع." },
+      description: { en: "A second-hand market for Android where people can list what they no longer use and find what they need from other sellers.", ar: "سوق للمستعمل على أندرويد، يعرض فيه الناس ما لم يعودوا بحاجة إليه ويشترون ما يحتاجونه من الآخرين." },
       techStack: ["Kotlin", "Jetpack Compose", "MVVM", "Clean Architecture", "Koin", "Retrofit", "OkHttp", "REST APIs"],
       link: "https://github.com/MohammedRAbed/LuqtaAndroidEcommerce",
       videoId: "TQR5NMoQviI",
@@ -72,7 +72,7 @@ export const projects: Project[] = [
       title: { en: "Volunteer Management System", ar: "نظام إدارة المتطوّعين" },
       category: { en: "Website", ar: "موقع ويب" },
       role: { en: "Backend Developer", ar: "مطوّر واجهات خلفية" },
-      description: { en: "Laravel admin dashboard for managing volunteers, assignments, locations, and role-based operations.", ar: "لوحة تحكّم مبنية على Laravel لإدارة المتطوّعين والتكليفات والمواقع والصلاحيات." },
+      description: { en: "Coordinators can see who is volunteering, assign tasks and keep track of where each person is needed.", ar: "يستطيع المنسّق توزيع المهام على المتطوّعين وتحديد موقع كلّ مهمّة ومراجعة التكليفات من مكان واحد." },
       techStack: ["Laravel", "PHP", "MySQL", "Sneat Admin", "Bootstrap 5", "HTML", "CSS", "JavaScript"],
       link: "https://github.com/MohammedRAbed/Volunteer-Management-System-Laravel-Sneat-Admin",
       details: [
@@ -88,7 +88,7 @@ export const projects: Project[] = [
       title: { en: "Expense Tracker API", ar: "واجهة برمجية لتتبّع المصروفات" },
       category: { en: "Backend API", ar: "واجهة برمجية خلفية" },
       role: { en: "Backend Developer", ar: "مطوّر واجهات خلفية" },
-      description: { en: "RESTful API for user and expense management with authentication, validation, and standardized errors.", ar: "واجهة REST لإدارة المستخدمين والمصروفات، مع مصادقة والتحقّق من المدخلات واستجابات أخطاء موحّدة." },
+      description: { en: "An API that lets people sign in and record expenses, with consistent feedback when an entry needs correcting.", ar: "واجهة برمجية تتيح للمستخدم تسجيل الدخول وتدوين مصروفاته، وتوضّح له أيّ مدخلات تحتاج إلى تصحيح." },
       techStack: ["Node.js", "Express.js", "JavaScript", "REST APIs", "MongoDB", "Mongoose", "JWT"],
       link: "https://github.com/MohammedRAbed/expense-tracker-api-nodejs",
       details: [
@@ -104,7 +104,7 @@ export const projects: Project[] = [
       title: { en: "Corners", ar: "كورنرز" },
       category: { en: "Mobile App", ar: "تطبيق جوّال" },
       role: { en: "Android Developer", ar: "مطوّر أندرويد" },
-      description: { en: "Food delivery Android application with restaurants, meals, cart, addresses, and order history.", ar: "تطبيق أندرويد لتوصيل الطعام يضمّ المطاعم والوجبات وسلة التسوّق والعناوين وسجلّ الطلبات." },
+      description: { en: "Diners can pick a restaurant, put together a meal, choose a delivery address and look up past orders on their phone.", ar: "يختار المستخدم المطعم والوجبات ويحدّد عنوان التوصيل من هاتفه، ويمكنه الرجوع إلى طلباته السابقة." },
       techStack: ["Kotlin", "Android XML", "Retrofit", "Glide", "Firebase Authentication", "Google Maps"],
       link: "https://github.com/MohammedRAbed/Corners",
       details: [
@@ -120,7 +120,7 @@ export const projects: Project[] = [
       title: { en: "Cloud Document Analyzer", ar: "محلّل المستندات السحابي" },
       category: { en: "Document processing", ar: "معالجة المستندات" },
       role: { en: "Backend Developer", ar: "مطوّر واجهات خلفية" },
-      description: { en: "A web tool for extracting, searching, and classifying content from uploaded documents.", ar: "أداة ويب لاستخلاص البيانات من المستندات المرفوعة والبحث في محتواها وتصنيفها." },
+      description: { en: "People can search the text inside uploaded documents and see how the files are grouped by subject.", ar: "يبحث المستخدم في نصوص المستندات التي يرفعها ويستعرض تصنيفاتها وملخّصاتها في لوحة واحدة." },
       techStack: ["FastAPI", "Python", "Firebase", "Cloud Firestore", "Bootstrap 5", "Chart.js", "scikit-learn"],
       details: [
         { en: "Built FastAPI endpoints for document uploads, extraction, search, and classification.", ar: "طوّرت واجهات برمجية باستخدام FastAPI لرفع المستندات واستخلاص البيانات منها والبحث فيها وتصنيفها." },
@@ -134,7 +134,7 @@ export const projects: Project[] = [
       title: { en: "GoTech", ar: "GoTech" },
       category: { en: "Responsive website", ar: "موقع ويب متجاوب" },
       role: { en: "Frontend Developer", ar: "مطوّر واجهات أمامية" },
-      description: { en: "A responsive company website with a services overview and a contact form.", ar: "موقع شركة متجاوب يعرّف بخدماتها ويوفّر نموذجًا للتواصل." },
+      description: { en: "Visitors can explore GoTech’s services and send the company a question from the same page, on a phone or desktop.", ar: "يتعرّف الزائر على خدمات الشركة ويرسل استفساره من الصفحة نفسها، سواء تصفّحها من الهاتف أو الحاسوب." },
       techStack: ["Bootstrap", "HTML", "CSS", "JavaScript"],
       details: [
         { en: "Built the landing page with Bootstrap and adapted its layout to different screen sizes.", ar: "طوّرت صفحة الهبوط باستخدام Bootstrap وكيّفت تصميمها مع أحجام الشاشات المختلفة." },
@@ -148,7 +148,7 @@ export const projects: Project[] = [
       title: { en: "Classimax", ar: "Classimax" },
       category: { en: "Web directory", ar: "دليل متاجر على الويب" },
       role: { en: "Backend Developer", ar: "مطوّر واجهات خلفية" },
-      description: { en: "A searchable store directory with reviews and an administration dashboard.", ar: "دليل متاجر يدعم البحث والتقييمات ويضمّ لوحة تحكّم للإدارة." },
+      description: { en: "Visitors can find shops and read reviews. Administrators manage listings, categories and reviews in one dashboard.", ar: "يبحث الزائر عن المتاجر ويقرأ آراء الآخرين، ويدير المشرف بيانات المتاجر وتصنيفاتها ومراجعاتها من لوحة واحدة." },
       techStack: ["PHP", "MariaDB", "SQL", "HTML", "CSS", "JavaScript", "Bootstrap", "SB Admin 2"],
       details: [
         { en: "Built the PHP backend and connected the store listings and dashboard to MariaDB.", ar: "طوّرت البنية الخلفية باستخدام PHP وربطت دليل المتاجر ولوحة الإدارة بقاعدة بيانات MariaDB." },

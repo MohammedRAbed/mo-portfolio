@@ -1,8 +1,9 @@
 import Image from "next/image";
-import { Braces, MapPin } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import type { Locale } from "@/lib/locale";
-import aboutPortrait from "../../public/assets/images/about-avatar.webp";
+import aboutPortrait from "../../public/assets/images/about-print.webp";
+import SectionTitle from "./SectionTitle";
 
 export default function About({ locale }: { locale: Locale }) {
     const { about: text, hero } = portfolioCopy[locale];
@@ -12,21 +13,20 @@ export default function About({ locale }: { locale: Locale }) {
             <div className="wrap section about-layout">
                 <figure className="portrait" data-reveal="print">
                     <div className="portrait-cutout">
-                        <Braces className="portrait-mark" aria-hidden="true" strokeWidth={.65} />
                         <Image src={aboutPortrait} sizes="(min-width: 801px) 30vw, 80vw" alt={hero.name}
-                            loading="eager" fetchPriority="low" placeholder="blur" />
+                            loading="lazy" fetchPriority="low" placeholder="blur" />
                     </div>
                     <figcaption><MapPin size={15} />{text.location}</figcaption>
                 </figure>
                 <div className="about-copy" data-reveal>
-                    <h2>{text.heading[0]} <em>{text.heading[1]}</em></h2>
-                    <h3>{text.lead[0]} <em>{text.lead[1]}</em>{text.lead[2]}</h3>
+                    <SectionTitle locale={locale}>{text.heading}</SectionTitle>
+                    <h3>
+                        {text.lead.intro}<strong>{text.lead.launch}</strong>
+                        {text.lead.bridge}<strong>{text.lead.growth}</strong>{text.lead.end}
+                    </h3>
                     <p>{text.bio}</p>
-                    <div className="graduate">
-                        <span className="label">{text.graduate}</span>
-                        <strong>{text.degree}</strong>
-                        <span>{text.institution}</span>
-                    </div>
+                    <p>{text.approach}</p>
+                    <a href="#contact" className="text-link">{text.contact} <ArrowUpRight className="directional" size={19} /></a>
                 </div>
             </div>
         </section>

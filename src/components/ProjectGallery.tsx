@@ -17,6 +17,7 @@ export default function ProjectGallery({ title, slides, labels, locale }: {
 }) {
     const dialogRef = useRef<HTMLDialogElement>(null);
     const thumbnailStrip = useRef<HTMLDivElement>(null);
+    const swipeStart = useRef<{ x: number; y: number } | null>(null);
     const titleId = useId();
     const [hasOpened, setHasOpened] = useState(false);
     const [index, setIndex] = useState(0);
@@ -89,7 +90,21 @@ export default function ProjectGallery({ title, slides, labels, locale }: {
                         </button>
                     </header>
                     <figure>
-                        <div className="gallery-stage">
+                        <div className="gallery-stage"
+                            onPointerDown={(event) => {
+                                swipeStart.current = event.pointerType === "touch" && event.isPrimary
+                                    ? { x: event.clientX, y: event.clientY } : null;
+                            }}
+                            onPointerCancel={() => { swipeStart.current = null; }}
+                            onPointerUp={(event) => {
+                                const start = swipeStart.current;
+                                swipeStart.current = null;
+                                if (!start || !event.isPrimary) return;
+                                const dx = event.clientX - start.x;
+                                const dy = event.clientY - start.y;
+                                if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+                                step(locale === "ar" ? Math.sign(dx) : -Math.sign(dx));
+                            }}>
                             {hasOpened && (
                                 <Image key={slide.image.src} src={slide.image} alt="" fill loading="eager"
                                     sizes={galleryImageSizes} className="gallery-image" placeholder="blur" />

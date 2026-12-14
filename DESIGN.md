@@ -1,163 +1,93 @@
 ---
 name: Mohammed Abed’s portfolio
-description: A software manual in paper, claret ink, and engraved illustrations.
+description: A bilingual portfolio with warm paper, burgundy ink and portraits printed from Mohammed’s photographs.
 colors:
-  paper: '#f6f0e3'
-  sheet: '#ebe3d0'
-  ink: '#302c25'
-  muted: '#655e52'
-  claret: '#7d303e'
-  line: '#c4bbaa'
-  strong-line: '#82796a'
-  olive: '#52643d'
-  band: '#432c32'
-  on-band: '#fbf0d9'
-  dark-paper: '#272421'
-  dark-sheet: '#302c28'
-  dark-ink: '#f3e9d6'
-  dark-muted: '#c1b5a3'
-  dark-claret: '#eda3a5'
-  dark-line: '#554d44'
-  dark-strong-line: '#928477'
-  dark-olive: '#bad19d'
-  dark-band: '#38232b'
-  mark-ink: '#a46e67'
-  dark-mark-ink: '#c59a87'
+  paper: '#faf6ee'
+  sheet: '#f1eae2'
+  ink: '#292022'
+  muted: '#635657'
+  accent: '#894559'
+  on-accent: '#fffaf3'
+  available: '#18785b'
+  line: '#ded2c9'
+  strong-line: '#907775'
+  print: '#dfb4b1'
+  contact: '#f0dcd7'
+  field: '#fffaf4'
+  dark-paper: '#1b1719'
+  dark-sheet: '#261f22'
+  dark-ink: '#fcf2e7'
+  dark-muted: '#d0bfb9'
+  dark-accent: '#e6a7b6'
+  dark-on-accent: '#301b24'
+  dark-available: '#79d4ab'
+  dark-line: '#47383e'
+  dark-strong-line: '#9f858b'
+  dark-print: '#885063'
+  dark-contact: '#39232d'
+  dark-field: '#23191f'
+  photo-paper: '#fff9ee'
+  photo-ink: '#3a2826'
+  photo-tape: '#914c60d9'
+  photo-shadow: '#421f2833'
+  photo-edge: '#421f2812'
+  control-shadow: '#35202524'
+  menu-shadow: '#3520251c'
 typography:
-  display:
-    fontFamily: Gloock, Georgia, serif
-    fontSize: clamp(4.4rem, 7.65vw, 7.1rem)
-    fontWeight: 400
-    lineHeight: 0.93
-    letterSpacing: -0.035em
-  display-stacked:
-    fontFamily: Gloock, Georgia, serif
-    fontSize: clamp(3rem, 15vw, 6rem)
-    fontWeight: 400
-    lineHeight: 0.93
-    letterSpacing: -0.035em
-  headline:
-    fontFamily: Gloock, Georgia, serif
-    fontSize: clamp(2.5rem, 4.7vw, 4.4rem)
-    fontWeight: 400
-    lineHeight: 1.12
-    letterSpacing: -0.035em
   title:
-    fontFamily: Gloock, Georgia, serif
-    fontSize: clamp(1.42rem, 2vw, 2rem)
+    fontFamily: Gloock, serif
     fontWeight: 400
-    lineHeight: 1.12
-    letterSpacing: -0.035em
-  emphasis:
-    fontFamily: Baskervville, Georgia, serif
+  subtitle:
+    fontFamily: Baskervville, serif
+    fontStyle: italic
     fontWeight: 400
   body:
     fontFamily: Hedvig Letters Sans, sans-serif
-    fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.65
-  label:
-    fontFamily: Barlow Condensed, sans-serif
-    fontSize: 0.85rem
-    fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: 0.11em
-  arabic-display:
-    fontFamily: Thmanyah Serif Display, Amiri, Georgia, serif
-    fontSize: clamp(4.2rem, 7.5vw, 7rem)
+  emphasis:
+    fontFamily: DM Sans, sans-serif
     fontWeight: 700
-    lineHeight: 1.08
+  arabic-title:
+    fontFamily: Amiri, serif
+    fontWeight: 700
+  arabic-subtitle:
+    fontFamily: Alexandria, sans-serif
+    fontWeight: 500
   arabic-body:
     fontFamily: IBM Plex Sans Arabic, sans-serif
-    fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.65
-  code:
-    fontFamily: Courier Prime, monospace
-    fontSize: 0.81rem
-    fontWeight: 400
-    lineHeight: 1.5
-rounded:
-  square: 0px
-  circle: 50%
-spacing:
-  social-gap: 8px
-  control-gap: 12px
-  heading-gap: 24px
-  section-block: clamp(54px, 5.8vw, 84px)
-components:
-  button-primary:
-    textColor: '{colors.paper}'
-    backgroundColor: '{colors.claret}'
-    rounded: '{rounded.square}'
-    padding: 11px 20px
-  gallery-trigger:
-    textColor: '{colors.claret}'
-    rounded: '{rounded.square}'
-    padding: 7px 11px
-    height: 44px
-  button-secondary:
-    textColor: '{colors.ink}'
-    rounded: '{rounded.square}'
-    padding: 11px 20px
-  input:
-    textColor: '{colors.on-band}'
-    rounded: '{rounded.square}'
-    padding: 10px 12px
-  nav-link:
-    textColor: '{colors.ink}'
-    padding: 10px 0
-  disclosure-icon:
-    size: 30px
-    rounded: '{rounded.circle}'
-  disclosure-icon-open:
-    size: 30px
-    rounded: '{rounded.circle}'
-    textColor: '{colors.paper}'
-    backgroundColor: '{colors.claret}'
+  arabic-emphasis:
+    fontFamily: Tajawal, sans-serif
+    fontWeight: 700
 ---
 
-# Mohammed Abed’s portfolio design system
+# Mohammed Abed’s portfolio
 
-## Overview
+## Section review
 
-**The vintage software manual**
+| Section | What got in the way | What changed |
+| --- | --- | --- |
+| Header | The link order differed from the reading order. Two language choices, a résumé link, and a menu crowded the Arabic phone header. | Projects comes first. The active section is underlined. The language switch names the destination. Contact has a dedicated desktop action and appears in the mobile menu. |
+| Introduction | Lists of technologies left readers to infer how the work helps them. | The introduction connects launching a business with the day-to-day work of serving customers. Availability sits next to location. The main actions lead to work samples and the downloadable CV. |
+| Portrait and technologies | Faint technical marks blended into the grain. The narrow specialty strip gave each technology little room on phones. | The suit portrait sits on a rose print. Only the marks change direction in Arabic. The seven tools return to their brand colors on hover or press. The full skills list remains below About. |
+| Projects | Nine full entries occupied the page before the biography. The longer Arabic filter labels wrapped unevenly. | The default view features Samir Mansour Bookshop, Elyaa Store, and Luqta. All nine projects remain available through the filters and the collection button. Each entry opens implementation notes and captioned screenshots. |
+| About | The opening repeated the introduction. The degree appeared here and again under Education. | The first-person story connects the Android internship to the bookstore and marketplace work. A second portrait and a direct contact link give the section its own purpose. |
+| Skills | Small monospaced labels and muted icons made categories and tools compete for attention. | Strong category labels and burgundy or rose icons distinguish the groups. On phones the tools wrap beneath each heading. Technology names retain their English reading direction. |
+| Experience | Stacks repeated across roles, lengthening the timeline even when every role was closed. | Role, employer, dates, and engagement type stay visible. Technologies and implementation notes open together. |
+| Education | Repeated captions and the long English secondary-school qualification made the two entries hard to scan. | Two compact records show dates, qualification, and institution. The narrower layout stacks the heading and records. |
+| Contact | The English paper metaphor and Arabic project question had different meanings. The email address was hidden behind an icon. | Both languages open with a project question. The form uses ivory fields on blush by day and dark fields on plum by night. The address is visible and selectable. The form retains explicit labels and localized status messages. |
+| Footer | Another full row of header-style controls competed with the end of the form. | The footer groups the wordmark, Gaza credit, and social links. The return-to-top control appears after scrolling. |
 
-An engraved portrait, a serif masthead, and visible paper grain give the page the character of a printed software manual. The featured galleries open on real project screenshots. Reading sections use an open column and horizontal rules.
+## Overall direction
 
-- Warm paper and claret ink in the light theme, with a charcoal reading surface in the dark theme.
-- Separate typefaces for titles, editorial emphasis, prose, labels, and code.
-- Ruled project entries, a year-marked career timeline, and a screenshot viewer.
+Use the texture of printed paper on the page and the section backgrounds. Keep the ink darkest on the name, reserve burgundy for the surname, actions and active states, and let the grain show through the pale rose behind the portrait. In dark mode, use charcoal stock and rose ink. Keep fields opaque and text crisp in both themes.
 
-## Colors
+Use two lines for the English name and a single line in Arabic. The role and the lead in About share a subtitle face. Use the bold face for controls, labels and project titles. Let Arabic join naturally, with generous line height and no added tracking. Keep both portraits in their original orientation. In Arabic the arrow approaches the portrait from the right and points down.
 
-Paper is the page ground. Sheet marks the biography and work history. Ink carries headings, while muted ink carries paragraph text and dates use claret. Claret also identifies primary actions, italic emphasis, open disclosure controls, and focus. Olive marks availability. The specialty strip and contact form share a deep band with warm lettering.
+The tool strip uses Laravel red, WordPress blue and Android green only on interaction. The other four marks use [Devicon](https://devicon.dev/) SVGs with their original gradients and shading. Keep the neutral state and the color state at the same size and position.
 
-The dark palette keeps the same semantic roles. Both portraits use transparent backgrounds and sit directly on the page stock. Use muted ink for the decorative developer marks.
+Content is capped at 1200 CSS pixels. The menu collapses at 960 pixels and the introduction stacks at 760. Project columns change from three to two below 960 and to one below 600. Keep the grid and the disclosure row calculations in sync in [globals.css](src/app/globals.css) and [ProjectGrid.tsx](src/components/ProjectGrid.tsx).
 
-## Typography
+The portrait settles as the arrow draws its loop, then its tip. The introduction finishes in just under two seconds. The availability ring repeats only while visible. Prepare offscreen sections once and unobserve each on entry. Focus immediately reveals keyboard destinations. Reduced motion presents the final state and preserves immediate color feedback.
 
-Gloock sets names and titles. Baskervville italic gives selected words a second voice and captions a lighter hand. Hedvig Letters Sans handles prose and controls. Barlow Condensed uses uppercase for labels. Courier Prime marks PHP syntax, stack names, and English dates. Arabic titles use locally installed Thmanyah Serif Display Bold when available and fall back to bundled Amiri. Amiri sets the Arabic masthead, and IBM Plex Sans Arabic handles reading and controls. The Arabic route flows right to left while technical names and email addresses keep their reading direction.
-
-## Layout
-
-The desktop wrapper uses 89% of the viewport up to 1240px. The introduction and figure share a spread. The project gallery uses three columns, two below 960px, and one below 600px. The biography uses up to 65 characters per line.
-
-The masthead switches to its compact menu at 880px. At 800px and below, place section descriptions below their titles. Skills stay in category rows. On phones up to 480px, place the skill names below their category label.
-
-## Elevation & Depth
-
-Use a tonal change and a hairline to separate sections. Paper grain runs through the masthead, page, and color bands in both themes. The engraved avatar settles into place with a brief contrast change. Project covers show the full image, and expanded project details sit on the sheet tone.
-
-## Shapes
-
-Primary actions, form fields, printed figures, and project covers have square corners. Reserve circles for the availability indicator and the plus/minus disclosure controls. The masthead monogram uses a double border.
-
-## Components
-
-- **Project entry.** Show the cover, category, title, summary, and primary technology. The filter row preserves the project order. One full-width disclosure per row shows the selected project’s notes, skill chips, links, and captioned screenshots. Open a screenshot in the viewer for enlargement and keyboard navigation.
-- **Career timeline.** A ruled year column anchors each role. Keep the employer, engagement type, date ranges, and skill chips visible when the implementation notes are collapsed.
-- **Buttons.** Fill the primary action with claret. Use a single dark rule around the secondary action. A rise of two pixels acknowledges hover.
-- **Masthead.** Keep the wordmark, section links, language switch, theme switch, and résumé link together. Navigation links gain a short underline on hover and keyboard focus.
-- **Form.** Use warm text on the dark band, a visible label above every field, and a pale submit button. Focus uses a contrasting outline.
-- **Motion.** Hero copy enters over 750ms and the engraved portrait takes 850ms. A brief reveal follows the first scroll into each section. The screenshot viewer opens over 340ms and closes over 200ms. Project and experience disclosures animate their grid rows over 340ms. Reduced motion keeps the same controls and skips the travel.
+Gallery navigation supports thumbnails, buttons, arrow keys and horizontal touch swipes. Escape closes the dialog or open menu.

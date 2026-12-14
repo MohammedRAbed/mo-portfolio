@@ -1,5 +1,6 @@
 import ExperienceDisclosure from "./ExperienceDisclosure";
 import SkillChips from "./SkillChips";
+import SectionTitle from "./SectionTitle";
 import { experience } from "@/data/experience";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { formatMonth, formatNumber, type Locale } from "@/lib/locale";
@@ -10,10 +11,7 @@ export default function Experience({ locale }: { locale: Locale }) {
     return (
         <section id="experience" className="history-section">
             <div className="wrap section">
-                <div className="experience-heading" data-reveal>
-                    <h2>{text.heading[0]} <em>{text.heading[1]}</em></h2>
-                    <p className="label section-caption">{text.caption}</p>
-                </div>
+                <SectionTitle locale={locale} reveal>{text.heading}</SectionTitle>
                 <ol className="experience-timeline">
                     {experience.map((job) => {
                         const year = job.periods[job.periods.length - 1].end.slice(0, 4);
