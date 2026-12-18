@@ -8,7 +8,7 @@ export default function Projects({ locale }: { locale: Locale }) {
 
     return (
         <section id="projects" className="section wrap">
-            <SectionTitle locale={locale} reveal>{text.heading}</SectionTitle>
+            <SectionTitle reveal>{text.heading}</SectionTitle>
             <ProjectGrid locale={locale} />
         </section>
     );

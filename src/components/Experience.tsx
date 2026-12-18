@@ -11,7 +11,7 @@ export default function Experience({ locale }: { locale: Locale }) {
     return (
         <section id="experience" className="history-section">
             <div className="wrap section">
-                <SectionTitle locale={locale} reveal>{text.heading}</SectionTitle>
+                <SectionTitle reveal>{text.heading}</SectionTitle>
                 <ol className="experience-timeline">
                     {experience.map((job) => {
                         const year = job.periods[job.periods.length - 1].end.slice(0, 4);

@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import type { Locale } from "@/lib/locale";
-import aboutPortrait from "../../public/assets/images/about-print.webp";
+import aboutPortrait from "../../public/assets/images/about-pixel.webp";
 import SectionTitle from "./SectionTitle";
 
 export default function About({ locale }: { locale: Locale }) {
@@ -11,7 +11,7 @@ export default function About({ locale }: { locale: Locale }) {
     return (
         <section id="about" className="about-section">
             <div className="wrap section about-layout">
-                <figure className="portrait" data-reveal="print">
+                <figure className="portrait" data-reveal="portrait">
                     <div className="portrait-cutout">
                         <Image src={aboutPortrait} sizes="(min-width: 801px) 30vw, 80vw" alt={hero.name}
                             loading="lazy" fetchPriority="low" placeholder="blur" />
@@ -19,7 +19,7 @@ export default function About({ locale }: { locale: Locale }) {
                     <figcaption><MapPin size={15} />{text.location}</figcaption>
                 </figure>
                 <div className="about-copy" data-reveal>
-                    <SectionTitle locale={locale}>{text.heading}</SectionTitle>
+                    <SectionTitle>{text.heading}</SectionTitle>
                     <h3>
                         {text.lead.intro}<strong>{text.lead.launch}</strong>
                         {text.lead.bridge}<strong>{text.lead.growth}</strong>{text.lead.end}

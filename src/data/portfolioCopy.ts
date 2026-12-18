@@ -34,7 +34,7 @@ export const portfolioCopy = {
         },
         projects: {
             heading: "Selected work",
-            showAll: "View all projects",
+            showAll: "More projects",
             showLess: "Show featured projects",
             details: "Project details",
             closeDetails: "Close details",
@@ -134,7 +134,7 @@ export const portfolioCopy = {
         },
         projects: {
             heading: "من أعمالي",
-            showAll: "عرض كل المشاريع",
+            showAll: "المزيد من المشاريع",
             showLess: "عرض المشاريع المختارة",
             details: "تفاصيل المشروع",
             closeDetails: "إغلاق التفاصيل",

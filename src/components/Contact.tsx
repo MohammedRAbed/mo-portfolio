@@ -47,7 +47,7 @@ export default function Contact({ locale, text, links, channelNames }: {
         <section id="contact" className="contact-section">
             <div className="wrap section contact-layout">
                 <div data-reveal>
-                    <SectionTitle locale={locale}>{text.heading}</SectionTitle>
+                    <SectionTitle>{text.heading}</SectionTitle>
                     <p className="contact-lead">
                         {text.description.intro}<strong>{text.description.idea}</strong>
                         {text.description.bridge}<strong>{text.description.collaboration}</strong>

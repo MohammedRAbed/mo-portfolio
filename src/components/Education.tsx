@@ -1,6 +1,7 @@
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { portfolioData } from "@/data/portfolioData";
 import { formatNumber, type Locale } from "@/lib/locale";
+import { CornerCubes } from "./DevMarks";
 import SectionTitle from "./SectionTitle";
 
 export default function Education({ locale }: { locale: Locale }) {
@@ -8,7 +9,10 @@ export default function Education({ locale }: { locale: Locale }) {
 
     return (
         <section id="education" className="wrap section history">
-            <SectionTitle locale={locale} reveal>{text.heading}</SectionTitle>
+            <div className="education-heading">
+                <SectionTitle reveal>{text.heading}</SectionTitle>
+                <CornerCubes stacked />
+            </div>
             <div className="history-items">
                 {portfolioData.education.map((item) => (
                     <article key={item.degree.en} data-reveal>

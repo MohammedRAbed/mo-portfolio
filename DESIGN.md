@@ -1,45 +1,43 @@
 ---
 name: Mohammed Abed’s portfolio
-description: A bilingual portfolio with warm paper, burgundy ink and portraits printed from Mohammed’s photographs.
+description: A bilingual portfolio based on the Pixel banner, with emerald ink, orange hatching and two pixel portraits.
 colors:
-  paper: '#faf6ee'
-  sheet: '#f1eae2'
-  ink: '#292022'
-  muted: '#635657'
-  accent: '#894559'
-  on-accent: '#fffaf3'
-  available: '#18785b'
-  line: '#ded2c9'
-  strong-line: '#907775'
-  print: '#dfb4b1'
-  contact: '#f0dcd7'
-  field: '#fffaf4'
-  dark-paper: '#1b1719'
-  dark-sheet: '#261f22'
-  dark-ink: '#fcf2e7'
-  dark-muted: '#d0bfb9'
-  dark-accent: '#e6a7b6'
-  dark-on-accent: '#301b24'
-  dark-available: '#79d4ab'
-  dark-line: '#47383e'
-  dark-strong-line: '#9f858b'
-  dark-print: '#885063'
-  dark-contact: '#39232d'
-  dark-field: '#23191f'
-  photo-paper: '#fff9ee'
-  photo-ink: '#3a2826'
-  photo-tape: '#914c60d9'
-  photo-shadow: '#421f2833'
-  photo-edge: '#421f2812'
-  control-shadow: '#35202524'
-  menu-shadow: '#3520251c'
+  paper: '#edf8ee'
+  sheet: '#d2efdf'
+  ink: '#102e2a'
+  muted: '#385751'
+  accent: '#00775b'
+  on-accent: '#f6fff8'
+  line: '#a5cebc'
+  strong-line: '#588075'
+  orange: '#f65b1c'
+  contact: '#d2efdf'
+  field: '#f8fff9'
+  available: '#00985c'
+  dark-paper: '#0a1c1b'
+  dark-sheet: '#12302a'
+  dark-ink: '#edfff3'
+  dark-muted: '#b1d3c6'
+  dark-accent: '#63f6b4'
+  dark-on-accent: '#09271f'
+  dark-line: '#30584d'
+  dark-strong-line: '#719e90'
+  dark-orange: '#ff8346'
+  dark-contact: '#12302a'
+  dark-field: '#0a211e'
+  dark-available: '#5afcac'
 typography:
   title:
-    fontFamily: Gloock, serif
+    fontFamily: Barlow Condensed, sans-serif
     fontWeight: 400
   subtitle:
-    fontFamily: Baskervville, serif
-    fontStyle: italic
+    fontFamily: JetBrains Mono, sans-serif
+    fontWeight: 400
+  label:
+    fontFamily: Chakra Petch, sans-serif
+    fontWeight: 400
+  marker:
+    fontFamily: Permanent Marker, sans-serif
     fontWeight: 400
   body:
     fontFamily: Hedvig Letters Sans, sans-serif
@@ -48,8 +46,8 @@ typography:
     fontFamily: DM Sans, sans-serif
     fontWeight: 700
   arabic-title:
-    fontFamily: Amiri, serif
-    fontWeight: 700
+    fontFamily: Changa, sans-serif
+    fontWeight: 800
   arabic-subtitle:
     fontFamily: Alexandria, sans-serif
     fontWeight: 500
@@ -57,37 +55,112 @@ typography:
     fontFamily: IBM Plex Sans Arabic, sans-serif
     fontWeight: 400
   arabic-emphasis:
+    fontFamily: Alexandria, sans-serif
+    fontWeight: 700
+  arabic-fallback:
     fontFamily: Tajawal, sans-serif
     fontWeight: 700
+rounded:
+  control: 2px
+components:
+  button-primary:
+    backgroundColor: '{colors.accent}'
+    textColor: '{colors.on-accent}'
+    rounded: '{rounded.control}'
+    padding: 10px 24px
+  button-secondary:
+    backgroundColor: '{colors.paper}'
+    textColor: '{colors.accent}'
+    rounded: '{rounded.control}'
+    padding: 10px 24px
+  button-contact:
+    backgroundColor: '{colors.ink}'
+    textColor: '{colors.paper}'
+    rounded: '{rounded.control}'
+    padding: 8px 20px
+  filter-selected:
+    backgroundColor: '{colors.ink}'
+    textColor: '{colors.paper}'
+    rounded: '{rounded.control}'
+    padding: 10px 16px
+  field:
+    backgroundColor: '{colors.field}'
+    textColor: '{colors.ink}'
+    rounded: '{rounded.control}'
+    padding: 13px 16px
+  tag:
+    backgroundColor: '{colors.paper}'
+    textColor: '{colors.muted}'
+    rounded: '{rounded.control}'
+    padding: 3px 8px
+  current:
+    backgroundColor: '{colors.paper}'
+    textColor: '{colors.accent}'
+    rounded: '{rounded.control}'
+    padding: 12px 0
+  heading:
+    backgroundColor: '{colors.paper}'
+    textColor: '{colors.ink}'
+    rounded: '{rounded.control}'
+    padding: '0'
 ---
 
 # Mohammed Abed’s portfolio
 
-## Section review
+## Overview
 
-| Section | What got in the way | What changed |
-| --- | --- | --- |
-| Header | The link order differed from the reading order. Two language choices, a résumé link, and a menu crowded the Arabic phone header. | Projects comes first. The active section is underlined. The language switch names the destination. Contact has a dedicated desktop action and appears in the mobile menu. |
-| Introduction | Lists of technologies left readers to infer how the work helps them. | The introduction connects launching a business with the day-to-day work of serving customers. Availability sits next to location. The main actions lead to work samples and the downloadable CV. |
-| Portrait and technologies | Faint technical marks blended into the grain. The narrow specialty strip gave each technology little room on phones. | The suit portrait sits on a rose print. Only the marks change direction in Arabic. The seven tools return to their brand colors on hover or press. The full skills list remains below About. |
-| Projects | Nine full entries occupied the page before the biography. The longer Arabic filter labels wrapped unevenly. | The default view features Samir Mansour Bookshop, Elyaa Store, and Luqta. All nine projects remain available through the filters and the collection button. Each entry opens implementation notes and captioned screenshots. |
-| About | The opening repeated the introduction. The degree appeared here and again under Education. | The first-person story connects the Android internship to the bookstore and marketplace work. A second portrait and a direct contact link give the section its own purpose. |
-| Skills | Small monospaced labels and muted icons made categories and tools compete for attention. | Strong category labels and burgundy or rose icons distinguish the groups. On phones the tools wrap beneath each heading. Technology names retain their English reading direction. |
-| Experience | Stacks repeated across roles, lengthening the timeline even when every role was closed. | Role, employer, dates, and engagement type stay visible. Technologies and implementation notes open together. |
-| Education | Repeated captions and the long English secondary-school qualification made the two entries hard to scan. | Two compact records show dates, qualification, and institution. The narrower layout stacks the heading and records. |
-| Contact | The English paper metaphor and Arabic project question had different meanings. The email address was hidden behind an icon. | Both languages open with a project question. The form uses ivory fields on blush by day and dark fields on plum by night. The address is visible and selectable. The form retains explicit labels and localized status messages. |
-| Footer | Another full row of header-style controls competed with the end of the form. | The footer groups the wordmark, Gaza credit, and social links. The return-to-top control appears after scrolling. |
+**Pixel**
 
-## Overall direction
+Carry the LinkedIn banner into the portfolio through the two-line name, stepped arrow and small stack of isometric cubes. The suit portrait introduces Mohammed. The hoodie portrait accompanies his first-person account in About.
 
-Use the texture of printed paper on the page and the section backgrounds. Keep the ink darkest on the name, reserve burgundy for the surname, actions and active states, and let the grain show through the pale rose behind the portrait. In dark mode, use charcoal stock and rose ink. Keep fields opaque and text crisp in both themes.
+Give the first three projects room to explain who uses each product and what it does. Preserve the original colors and detail of the work itself.
 
-Use two lines for the English name and a single line in Arabic. The role and the lead in About share a subtitle face. Use the bold face for controls, labels and project titles. Let Arabic join naturally, with generous line height and no added tracking. Keep both portraits in their original orientation. In Arabic the arrow approaches the portrait from the right and points down.
+- Emerald actions and orange hatching on pale green or deep teal.
+- Live headings in both writing systems.
+- Full-width featured projects followed by an expandable grid.
 
-The tool strip uses Laravel red, WordPress blue and Android green only on interaction. The other four marks use [Devicon](https://devicon.dev/) SVGs with their original gradients and shading. Keep the neutral state and the color state at the same size and position.
+## Colors
 
-Content is capped at 1200 CSS pixels. The menu collapses at 960 pixels and the introduction stacks at 760. Project columns change from three to two below 960 and to one below 600. Keep the grid and the disclosure row calculations in sync in [globals.css](src/app/globals.css) and [ProjectGrid.tsx](src/components/ProjectGrid.tsx).
+Use paper for the page and sheet for the technology strip, About and work history. Keep prose in ink or muted ink. The surname, primary actions, skill icons and active links use emerald by day and mint by night. Reserve orange for stripes, separators and small blocks. The original MA monogram follows the accent in the header and footer. The favicon uses white on emerald.
 
-The portrait settles as the arrow draws its loop, then its tip. The introduction finishes in just under two seconds. The availability ring repeats only while visible. Prepare offscreen sections once and unobserve each on entry. Focus immediately reveals keyboard destinations. Reduced motion presents the final state and preserves immediate color feedback.
+## Typography
 
-Gallery navigation supports thumbnails, buttons, arrow keys and horizontal touch swipes. Escape closes the dialog or open menu.
+Use uppercase Barlow Condensed for English display text, JetBrains Mono for the role and About lead, and Chakra Petch for English controls. Limit Permanent Marker to availability. Set English paragraphs in Hedvig Letters Sans and supporting titles in DM Sans.
+
+Use Changa for Arabic headings, Alexandria for labels and the role, and IBM Plex Sans Arabic for prose. Allow 1.85 line height for Arabic body text and 1.65 for English. Mirror the arrow and cubes in Arabic. Keep the portrait in its original orientation in both languages. Keep both names on two lines.
+
+## Layout
+
+Cap content at 1200 CSS pixels. Collapse navigation at 960 pixels. Stack the introduction and featured project layouts at 760. Alternate cover placement on wider screens. The remaining grid changes from three columns to two below 960 pixels and one below 600. Keep disclosure row calculations aligned in [globals.css](src/app/globals.css) and [ProjectGrid.tsx](src/components/ProjectGrid.tsx).
+
+## Elevation & Depth
+
+Use fine rules between projects and skill groups. The portrait sits flush with the technology strip. Keep the gallery over a dim backdrop and the sticky header clear of anchor destinations.
+
+## Shapes
+
+Use 2px corners on controls and fields. A circular dot signals availability. Use a subtle square texture across all sections, strongest at the edges. Stagger the cube entrances beside Skills and Education on scroll. Stripe underlines repeat every 13px at 119 degrees.
+
+## Components
+
+- **Navigation.** Put Projects first. Underline the active section, name the destination language and move Contact into the mobile menu.
+- **Introduction.** Pair availability with location. Lead to work samples and the CV. Reveal the portrait in twelve steps, assemble the cubes in sequence and trace the arrow. Pulse availability only while visible.
+- **Projects.** Show Samir Mansour Bookshop, Elyaa Store and Luqta one at a time in normal scroll order. More projects adds the remaining six entries. Give each featured project its own disclosure row. Start grid grouping again after the third. Preserve filters, implementation notes and captioned screenshots.
+- **Gallery.** Support thumbnails, buttons, arrow keys and horizontal touch swipes. Escape closes the dialog or open menu.
+- **About and skills.** Connect the Android internship to the bookstore and marketplace work. Keep a direct contact link. On phones wrap tools beneath their category headings.
+- **Experience and education.** Keep role, employer, dates and engagement type visible. Expand technologies and notes together. Keep qualifications and institutions in two compact education records.
+- **Contact and footer.** Keep the address selectable and fields opaque. Use visible labels and localized feedback. Group the wordmark, Gaza credit and social links in the footer. Reveal the return control after scrolling.
+
+## Do's and Don'ts
+
+### Do
+
+- Keep technology names left to right in both languages.
+- Reveal keyboard destinations immediately and show final states under reduced motion.
+- Use the supplied portfolio content or CV for project claims.
+
+### Don't
+
+- Avoid tracking Arabic text or crowding dots and vowel marks with a stripe.
+- Keep decorative textures off project screenshots and form fields.
+- Avoid mirroring the portrait when the reading direction changes.

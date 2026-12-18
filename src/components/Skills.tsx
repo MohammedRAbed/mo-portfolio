@@ -2,6 +2,7 @@ import { portfolioCopy } from "@/data/portfolioCopy";
 import { portfolioData } from "@/data/portfolioData";
 import { skillIcons } from "@/lib/skillIcons";
 import type { Locale } from "@/lib/locale";
+import { CornerCubes } from "./DevMarks";
 import SectionTitle from "./SectionTitle";
 
 export default function Skills({ locale }: { locale: Locale }) {
@@ -9,7 +10,10 @@ export default function Skills({ locale }: { locale: Locale }) {
 
     return (
         <section id="skills" className="wrap section">
-            <SectionTitle locale={locale} reveal>{text.heading}</SectionTitle>
+            <div className="skills-heading">
+                <SectionTitle reveal>{text.heading}</SectionTitle>
+                <CornerCubes />
+            </div>
             <dl className="skills-index" data-reveal>
                 {portfolioData.skills.map(({ label, items }) => (
                     <div className="skills-row" key={label.en}>

@@ -8,8 +8,8 @@ import { Providers } from "@/components/Providers";
 import { portfolioCopy } from "@/data/portfolioCopy";
 import { localePaths, type Locale } from "@/lib/locale";
 
-const display = localFont({ src: "./fonts/gloock.woff2", variable: "--display", weight: "400", preload: false });
-const subtitle = localFont({ src: "./fonts/baskervville-italic.woff2", variable: "--subtitle", weight: "400", style: "italic", preload: false });
+const display = localFont({ src: "./fonts/barlow-pixel.woff2", variable: "--display", weight: "400", preload: false });
+const subtitle = localFont({ src: "./fonts/jetbrains-mono.woff2", variable: "--subtitle", weight: "400", preload: false });
 const body = localFont({ src: "./fonts/hedvig.woff2", variable: "--body", weight: "400", preload: false });
 const sans = localFont({ src: "./fonts/dm-sans.woff2", variable: "--sans", weight: "100 1000" });
 const arabic = localFont({
@@ -18,7 +18,7 @@ const arabic = localFont({
 });
 
 const arabicDisplay = localFont({
-    src: "./fonts/amiri-arabic.woff2", variable: "--arabic-display", weight: "700", preload: false, adjustFontFallback: false,
+    src: "./fonts/changa.ttf", variable: "--arabic-display", weight: "800", preload: false, adjustFontFallback: false,
 });
 const arabicBody = localFont({
     src: "./fonts/ibm-plex-sans-arabic.woff2", variable: "--arabic-body", weight: "400", preload: false, adjustFontFallback: false,
@@ -26,7 +26,9 @@ const arabicBody = localFont({
 const arabicBold = localFont({
     src: "./fonts/tajawal-bold.woff2", variable: "--arabic-bold", weight: "700", preload: false, adjustFontFallback: false,
 });
-const fonts = [display, subtitle, body, sans, arabicDisplay, arabic, arabicBody, arabicBold]
+const label = localFont({ src: "./fonts/chakra-petch.woff2", variable: "--label", preload: false });
+const marker = localFont({ src: "./fonts/permanent-marker.woff2", variable: "--marker", preload: false });
+const fonts = [label, marker, display, subtitle, body, sans, arabicDisplay, arabic, arabicBody, arabicBold]
     .map(font => font.variable).join(" ");
 
 export function portfolioMetadata(locale: Locale): Metadata {

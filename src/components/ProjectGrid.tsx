@@ -17,6 +17,7 @@ import SkillChips from "./SkillChips";
 const phone = "(max-width: 599px)";
 const tablet = "(max-width: 959px)";
 const coverSizes = "(max-width: 599px) 89vw, (max-width: 959px) 44vw, (max-width: 1393px) 29vw, 392px";
+const storySizes = "(max-width: 760px) 90vw, (max-width: 1393px) 48vw, 660px";
 const filters = ["featured", ...projectFilters] as const;
 const featuredCount = 3;
 
@@ -84,6 +85,7 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
     const [expandedId, setExpandedId] = useState<Project["id"]>();
     // Keep the last content in each row available for its closing transition.
     const [recentProjects, setRecentProjects] = useState<Project[]>([]);
+    const gridStart = filter === "featured" || filter === "all" ? featuredCount : 0;
     const visibleProjects = filter === "featured" ? projects.slice(0, featuredCount)
         : projects.filter((project) => matchesFilter(project, filter));
 
@@ -157,10 +159,12 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
                 ))}
             </div>
             <p className="sr-only" aria-live="polite">{text.results} {formatNumber(visibleProjects.length, locale)}</p>
-            <div id="project-list" className="project-grid" ref={gridRef} data-reveal>
+            <div id="project-list" className="project-grid" ref={gridRef}>
                 {visibleProjects.map((project, index) => {
-                    const firstInRow = index - (index % columns);
-                    const lastInRow = Math.min(firstInRow + columns, visibleProjects.length) - 1;
+                    // Full-width stories each own a disclosure row. Start grid grouping afresh after them.
+                    const featured = index < gridStart;
+                    const firstInRow = featured ? index : index - ((index - gridStart) % columns);
+                    const lastInRow = featured ? index : Math.min(firstInRow + columns, visibleProjects.length) - 1;
                     const rowId = `project-row-${visibleProjects[firstInRow].id}`;
                     const rowProject = index === lastInRow
                         ? recentProjects.find(({ id }) => visibleProjects.slice(firstInRow, lastInRow + 1).some((item) => item.id === id))
@@ -169,21 +173,24 @@ export default function ProjectGrid({ locale }: { locale: Locale }) {
 
                     return (
                         <Fragment key={project.id}>
-                            <article className="project-feature" data-first-screenshot={projectScreenshots(project.id)[0].image.src}>
+                            <article className={featured ? "project-feature story" : "project-feature"}
+                                data-reveal={featured ? "story" : undefined} data-first-screenshot={projectScreenshots(project.id)[0].image.src}>
                                 <div className="project-cover">
-                                    <Image src={projectCover(project.id)} alt="" fill sizes={coverSizes}
+                                    <Image src={projectCover(project.id)} alt="" fill sizes={featured ? storySizes : coverSizes}
                                         loading="lazy" placeholder="blur" />
                                 </div>
-                                <div className="project-meta">
-                                    <span className="label">{project.category[locale]}</span>
-                                    <bdi className="skill-chip" lang="en" dir="ltr">{project.techStack[0]}</bdi>
+                                <div className="project-summary">
+                                    <div className="project-meta">
+                                        <span className="label">{project.category[locale]}</span>
+                                        <bdi className="skill-chip" lang="en" dir="ltr">{project.techStack[0]}</bdi>
+                                    </div>
+                                    <h3>{title}</h3>
+                                    <p className="description">{project.description[locale]}</p>
+                                    <button type="button" className="project-toggle disclosure-trigger" id={`${project.id}-toggle`}
+                                        aria-expanded={expandedId === project.id} aria-controls={rowId} onClick={() => toggleProject(project)}>
+                                        {text.details}<span className="sr-only">{`: ${title}`}</span><DisclosureIcon />
+                                    </button>
                                 </div>
-                                <h3>{title}</h3>
-                                <p className="description">{project.description[locale]}</p>
-                                <button type="button" className="project-toggle disclosure-trigger" id={`${project.id}-toggle`}
-                                    aria-expanded={expandedId === project.id} aria-controls={rowId} onClick={() => toggleProject(project)}>
-                                    {text.details}<span className="sr-only">{`: ${title}`}</span><DisclosureIcon />
-                                </button>
                             </article>
                             {index === lastInRow && (
                                 <DisclosurePanel id={rowId} open={!!rowProject && rowProject.id === expandedId}
