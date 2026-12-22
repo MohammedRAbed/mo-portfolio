@@ -1,3 +1,4 @@
+import { CornerCubes } from "./DevMarks";
 import ExperienceDisclosure from "./ExperienceDisclosure";
 import SkillChips from "./SkillChips";
 import SectionTitle from "./SectionTitle";
@@ -11,7 +12,10 @@ export default function Experience({ locale }: { locale: Locale }) {
     return (
         <section id="experience" className="history-section">
             <div className="wrap section">
-                <SectionTitle reveal>{text.heading}</SectionTitle>
+                <div className="experience-heading">
+                    <SectionTitle reveal>{text.heading}</SectionTitle>
+                    <CornerCubes stacked />
+                </div>
                 <ol className="experience-timeline">
                     {experience.map((job) => {
                         const year = job.periods[job.periods.length - 1].end.slice(0, 4);

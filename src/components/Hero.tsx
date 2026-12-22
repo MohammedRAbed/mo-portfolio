@@ -7,7 +7,7 @@ import { portfolioData } from "@/data/portfolioData";
 import { skillIcons } from "@/lib/skillIcons";
 import type { Locale } from "@/lib/locale";
 
-const stack = ["Laravel", "PHP", "PostgreSQL", "Next.js", "WordPress", "Android", "Kotlin"];
+const stack = ["Laravel", "PHP", "PostgreSQL", "Next.js", "WordPress", "Android", "Jetpack Compose", "Kotlin"];
 
 export default function Hero({ locale }: { locale: Locale }) {
     const { personalInfo } = portfolioData;
@@ -50,7 +50,7 @@ export default function Hero({ locale }: { locale: Locale }) {
                         return (
                             <li key={name} data-tool={name} dir="ltr">
                                 <Icon aria-hidden="true" />
-                                <span className={name === "PHP" ? "sr-only" : undefined}>{name}</span>
+                                <span>{name}</span>
                             </li>
                         );
                     })}
